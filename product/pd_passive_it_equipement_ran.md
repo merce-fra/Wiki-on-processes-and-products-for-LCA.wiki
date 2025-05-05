@@ -4,7 +4,7 @@
 
 ## List of processes
 
-* [ps_passive_it_equipement_ran_list_tdf](process/ps_passive_it_equipement_ran_list_tdf) - Quantity: None unit
+* [ps_passive_it_equipement_ran_list_tdf](ps_passive_it_equipement_ran_list_tdf) - Quantity: None unit
 
 
 

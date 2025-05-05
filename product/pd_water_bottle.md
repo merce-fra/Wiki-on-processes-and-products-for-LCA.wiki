@@ -4,7 +4,7 @@
 
 ## List of processes
 
-* [ps_water_bottle_production](process/ps_water_bottle_production) - Quantity: 1 unit
+* [ps_water_bottle_production](ps_water_bottle_production) - Quantity: 1 unit
 
 
 

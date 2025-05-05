@@ -13,22 +13,22 @@
 
 ### Production
 
-* [pd_gpu](Product/pd_gpu) - Quantity: None unit
+* [pd_gpu](pd_gpu) - Quantity: None unit
 
 
 ### Consumption
 
 
 Product:
-* [pd_electrolytic_capacitors](Product/pd_electrolytic_capacitors) - Quantity: 5.2 g - Amount: 4 - Database: Not specified
-* [pd_smd](Product/pd_smd) - Quantity: 22.2 g - Amount: 258 - Database: Not specified
-* [pd_inductors](Product/pd_inductors) - Quantity: 3.8 g - Amount: 2 - Database: Not specified
-* [pd_ics](Product/pd_ics) - Quantity: 10.0 g - Amount: 24 - Database: Not specified
-* [pd_memory_ics](Product/pd_memory_ics) - Quantity: 8.0 g - Amount: 4 - Database: Not specified
-* [pd_die](Product/pd_die) - Quantity: 81.0 mm2 - Amount: 1 - Database: Not specified
-* [pd_pcb](Product/pd_pcb) - Quantity: 10336.0 mm2 - Amount: 1 - Database: Not specified
-* [pd_connectors](Product/pd_connectors) - Quantity: 20.0 g - Amount: 3 - Database: Not specified
-* [pd_integrated_circuits](Product/pd_integrated_circuits) - Quantity: 8.0 g - Amount: 1 - Database: Not specified
+* [pd_electrolytic_capacitors](pd_electrolytic_capacitors) - Quantity: 5.2 g - Amount: 4 - Database: Not specified
+* [pd_smd](pd_smd) - Quantity: 22.2 g - Amount: 258 - Database: Not specified
+* [pd_inductors](pd_inductors) - Quantity: 3.8 g - Amount: 2 - Database: Not specified
+* [pd_ics](pd_ics) - Quantity: 10.0 g - Amount: 24 - Database: Not specified
+* [pd_memory_ics](pd_memory_ics) - Quantity: 8.0 g - Amount: 4 - Database: Not specified
+* [pd_die](pd_die) - Quantity: 81.0 mm2 - Amount: 1 - Database: Not specified
+* [pd_pcb](pd_pcb) - Quantity: 10336.0 mm2 - Amount: 1 - Database: Not specified
+* [pd_connectors](pd_connectors) - Quantity: 20.0 g - Amount: 3 - Database: Not specified
+* [pd_integrated_circuits](pd_integrated_circuits) - Quantity: 8.0 g - Amount: 1 - Database: Not specified
 
 Process:
 

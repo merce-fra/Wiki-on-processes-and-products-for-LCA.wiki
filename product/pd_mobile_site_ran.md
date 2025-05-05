@@ -4,7 +4,7 @@
 
 ## List of processes
 
-* [ps_mobile_site_ran_installation_tdf](process/ps_mobile_site_ran_installation_tdf) - Quantity: None unit
+* [ps_mobile_site_ran_installation_tdf](ps_mobile_site_ran_installation_tdf) - Quantity: None unit
 
 
 

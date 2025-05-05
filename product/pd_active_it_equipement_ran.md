@@ -4,7 +4,7 @@
 
 ## List of processes
 
-* [ps_active_it_equipement_ran_list_tdf_2_cisco](process/ps_active_it_equipement_ran_list_tdf_2_cisco) - Quantity: None unit
+* [ps_active_it_equipement_ran_list_tdf_2_cisco](ps_active_it_equipement_ran_list_tdf_2_cisco) - Quantity: None unit
 
 
 

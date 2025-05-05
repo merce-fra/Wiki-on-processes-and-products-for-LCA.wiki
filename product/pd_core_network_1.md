@@ -4,7 +4,7 @@
 
 ## List of processes
 
-* [ps_core_network_installation_tdf](process/ps_core_network_installation_tdf) - Quantity: None unit
+* [ps_core_network_installation_tdf](ps_core_network_installation_tdf) - Quantity: None unit
 
 
 

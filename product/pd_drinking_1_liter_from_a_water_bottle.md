@@ -4,7 +4,7 @@
 
 ## List of processes
 
-* [ps_drinking_water_from_a_bottle](process/ps_drinking_water_from_a_bottle) - Quantity: 1 liter
+* [ps_drinking_water_from_a_bottle](ps_drinking_water_from_a_bottle) - Quantity: 1 liter
 
 
 

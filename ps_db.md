@@ -4,24 +4,24 @@
 
 ## Downstream
 
-* [ps_drinking_water_from_a_bottle](process/ps_drinking_water_from_a_bottle)
-* [ps_water_bottle_production](process/ps_water_bottle_production)
+* [ps_drinking_water_from_a_bottle](ps_drinking_water_from_a_bottle)
+* [ps_water_bottle_production](ps_water_bottle_production)
 
 ## Midstream
 
-* [ps_hydrogen_production_gaseous_200_bar_from_smr_natural_gas_production](process/ps_hydrogen_production_gaseous_200_bar_from_smr_natural_gas_production)
-* [ps_tube-trailer_unit_infrastructure_4-tubes_carbon_fiber_production](process/ps_tube-trailer_unit_infrastructure_4-tubes_carbon_fiber_production)
+* [ps_hydrogen_production_gaseous_200_bar_from_smr_natural_gas_production](ps_hydrogen_production_gaseous_200_bar_from_smr_natural_gas_production)
+* [ps_tube-trailer_unit_infrastructure_4-tubes_carbon_fiber_production](ps_tube-trailer_unit_infrastructure_4-tubes_carbon_fiber_production)
 
 ## Upstream
 
 
 ## To be classified
 
-* [ps_active_it_equipement_ran_list_tdf](process/ps_active_it_equipement_ran_list_tdf)
-* [ps_active_it_equipement_ran_list_tdf_2_cisco](process/ps_active_it_equipement_ran_list_tdf_2_cisco)
-* [ps_core_network_installation_tdf](process/ps_core_network_installation_tdf)
-* [ps_db](process/ps_db)
-* [ps_gpu_loubet](process/ps_gpu_loubet)
-* [ps_installation_and_usage_of_private_mobil_network_for_one_year_tdf](process/ps_installation_and_usage_of_private_mobil_network_for_one_year_tdf)
-* [ps_mobile_site_ran_installation_tdf](process/ps_mobile_site_ran_installation_tdf)
-* [ps_passive_it_equipement_ran_list_tdf](process/ps_passive_it_equipement_ran_list_tdf)
+* [ps_active_it_equipement_ran_list_tdf](ps_active_it_equipement_ran_list_tdf)
+* [ps_active_it_equipement_ran_list_tdf_2_cisco](ps_active_it_equipement_ran_list_tdf_2_cisco)
+* [ps_core_network_installation_tdf](ps_core_network_installation_tdf)
+* [ps_db](ps_db)
+* [ps_gpu_loubet](ps_gpu_loubet)
+* [ps_installation_and_usage_of_private_mobil_network_for_one_year_tdf](ps_installation_and_usage_of_private_mobil_network_for_one_year_tdf)
+* [ps_mobile_site_ran_installation_tdf](ps_mobile_site_ran_installation_tdf)
+* [ps_passive_it_equipement_ran_list_tdf](ps_passive_it_equipement_ran_list_tdf)
