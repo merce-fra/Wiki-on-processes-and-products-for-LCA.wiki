@@ -1,4 +1,4 @@
-# Overview of wiki to list existing products and processes found in the public domain
+# Overview of the wiki
 
 A **product** can have multiple processes (e.g., due to regional or technical differences).
 A **process** defines the input and output products (technosphere flows) as well as consumed and emitted biosphere flows.
