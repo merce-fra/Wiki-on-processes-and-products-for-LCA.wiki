@@ -2,7 +2,6 @@
 ## End products or processes
 
 * [pd_gpu](pd_gpu)
-* [pd_installation_and_usage_of_private_mobil_network_for_one_year](pd_installation_and_usage_of_private_mobil_network_for_one_year)
 
 ## Downstream
 
@@ -19,9 +18,7 @@
 
 ## To be classified
 
-* [pd_active_it_equipement_ran](pd_active_it_equipement_ran)
 * [pd_connectors](pd_connectors)
-* [pd_core_network_1](pd_core_network_1)
 * [pd_db](pd_db)
 * [pd_die](pd_die)
 * [pd_electrolytic_capacitors](pd_electrolytic_capacitors)
@@ -29,7 +26,5 @@
 * [pd_inductors](pd_inductors)
 * [pd_integrated_circuits](pd_integrated_circuits)
 * [pd_memory_ics](pd_memory_ics)
-* [pd_mobile_site_ran](pd_mobile_site_ran)
-* [pd_passive_it_equipement_ran](pd_passive_it_equipement_ran)
 * [pd_pcb](pd_pcb)
 * [pd_smd](pd_smd)
