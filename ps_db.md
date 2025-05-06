@@ -1,10 +1,28 @@
 
 ## End products or processes
 
+* [ps_dell_3620_computer_loubet](ps_dell_3620_computer_loubet)
+* [ps_raspberry_pi4_revb](ps_raspberry_pi4_revb)
 
 ## Downstream
 
+* [ps_assembly_of_computer](ps_assembly_of_computer)
+* [ps_dell_3620_chassis](ps_dell_3620_chassis)
+* [ps_dell_3620_components](ps_dell_3620_components)
 * [ps_drinking_water_from_a_bottle](ps_drinking_water_from_a_bottle)
+* [ps_gpu_loubet](ps_gpu_loubet)
+* [ps_motherboard](ps_motherboard)
+* [ps_packaging_of_computer](ps_packaging_of_computer)
+* [ps_production_of_tap_water](ps_production_of_tap_water)
+* [ps_ram](ps_ram)
+* [ps_raspberry_pi4_revb_assembly](ps_raspberry_pi4_revb_assembly)
+* [ps_raspberry_pi4_revb_chassis](ps_raspberry_pi4_revb_chassis)
+* [ps_raspberry_pi4_revb_components](ps_raspberry_pi4_revb_components)
+* [ps_raspberry_pi4_revb_end_of_life](ps_raspberry_pi4_revb_end_of_life)
+* [ps_raspberry_pi4_revb_packaging](ps_raspberry_pi4_revb_packaging)
+* [ps_raspberry_pi4_revb_transport](ps_raspberry_pi4_revb_transport)
+* [ps_raspberry_pi4_revb_use](ps_raspberry_pi4_revb_use)
+* [ps_use_of_computer](ps_use_of_computer)
 * [ps_water_bottle_production](ps_water_bottle_production)
 
 ## Midstream
@@ -14,28 +32,9 @@
 
 ## Upstream
 
+* [ps_electricity](ps_electricity)
+* [ps_electricity_low_voltage](ps_electricity_low_voltage)
 
 ## To be classified
 
-* [ps_assembly_of_computer](ps_assembly_of_computer)
 * [ps_db](ps_db)
-* [ps_dell_3620](ps_dell_3620)
-* [ps_dell_3620_chassis](ps_dell_3620_chassis)
-* [ps_dell_3620_components](ps_dell_3620_components)
-* [ps_dell_3620_computer_loubet](ps_dell_3620_computer_loubet)
-* [ps_electricity](ps_electricity)
-* [ps_electricity_low_voltage](ps_electricity_low_voltage)
-* [ps_gpu_loubet](ps_gpu_loubet)
-* [ps_motherboard](ps_motherboard)
-* [ps_packaging_of_computer](ps_packaging_of_computer)
-* [ps_production_of_tap_water](ps_production_of_tap_water)
-* [ps_ram](ps_ram)
-* [ps_raspberry_pi4_revb](ps_raspberry_pi4_revb)
-* [ps_raspberry_pi4_revb_assembly](ps_raspberry_pi4_revb_assembly)
-* [ps_raspberry_pi4_revb_chassis](ps_raspberry_pi4_revb_chassis)
-* [ps_raspberry_pi4_revb_components](ps_raspberry_pi4_revb_components)
-* [ps_raspberry_pi4_revb_end_of_life](ps_raspberry_pi4_revb_end_of_life)
-* [ps_raspberry_pi4_revb_packaging](ps_raspberry_pi4_revb_packaging)
-* [ps_raspberry_pi4_revb_transport](ps_raspberry_pi4_revb_transport)
-* [ps_raspberry_pi4_revb_use](ps_raspberry_pi4_revb_use)
-* [ps_use_of_computer](ps_use_of_computer)
