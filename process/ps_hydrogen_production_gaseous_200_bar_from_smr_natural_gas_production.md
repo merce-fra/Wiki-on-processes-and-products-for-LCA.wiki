@@ -7,6 +7,7 @@
 
   * Database: hydrogen_demo
   * Location: RER
+  * Added by: Vincent Corlay (v.corlay@fr.merce.mee.com)
 
 
 ## Technosphere Flow
@@ -41,6 +42,7 @@ Product:
 * [pd_portafer](pd_portafer) - Quantity: 2.603e-06 kilogram - Database: ev391cutoff 
 * [pd_nickel,_class_1](pd_nickel,_class_1) - Quantity: 1.6910012049805864e-06 kilogram - Database: ev391cutoff 
 * [pd_zeolite,_powder](pd_zeolite,_powder) - Quantity: 7.35751288389381e-06 kilogram - Database: ev391cutoff 
+
 Process:
 
 Chimaera (to be classified - put in process by default):
@@ -77,4 +79,5 @@ Chimaera (to be classified - put in process by default):
 
 ## Information
 
-  * Source file: lci_rawdata_import_corrected.xlsx
+  * Added by: Vincent Corlay (v.corlay@fr.merce.mee.com)
+  * From brightway example "lci_rawdata_import_corrected.xlsx"

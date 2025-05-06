@@ -7,6 +7,7 @@
 
   * Database: hydrogen_demo
   * Location: GLO
+  * Added by: Vincent Corlay (v.corlay@fr.merce.mee.com)
 
 
 ## Technosphere Flow
@@ -26,6 +27,7 @@ Product:
 
 * [pd_carbon_fibre_reinforced_plastic,_injection_moulded](pd_carbon_fibre_reinforced_plastic,_injection_moulded) - Quantity: 9808 kilogram - Database: ev391cutoff 
 * [pd_polyethylene,_high_density,_granulate](pd_polyethylene,_high_density,_granulate) - Quantity: 1120 kilogram - Database: ev391cutoff 
+
 Process:
 
 Chimaera (to be classified - put in process by default):
@@ -41,4 +43,4 @@ Chimaera (to be classified - put in process by default):
 
 ## Information
 
-  * Source file: lci_rawdata_import_corrected.xlsx
+  * From brightway example "lci_rawdata_import_corrected.xlsx"

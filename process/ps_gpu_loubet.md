@@ -5,6 +5,7 @@
 ## Characteristics
 
 
+  * Added by: Vincent Corlay (v.corlay@fr.merce.mee.com)
 
 
 ## Technosphere Flow
@@ -41,7 +42,7 @@ Chimaera (to be classified - put in process by default):
 
 ## Information
 
-
-Paper: Life cycle assessment of ICT in higher education: a comparison between desktop and single-board computers
-Authors: Philippe Loubet, Adrien Vincent, Annabelle Collin, Corinne Dejous, Anthony Ghiotto, Christophe Jego
+  * Added by: Vincent Corlay (v.corlay@fr.merce.mee.com)
+  * From paper: Life cycle assessment of ICT in higher education: a comparison between desktop and single-board computers
+  Authors: Philippe Loubet, Adrien Vincent, Annabelle Collin, Corinne Dejous, Anthony Ghiotto, Christophe Jego
 

@@ -26,6 +26,7 @@ Product:
 
 * [pd_aluminium,_wrought_alloy](pd_aluminium,_wrought_alloy) - Quantity: 0.33 kilogram - Database: ecoinvent-391-cutoff 
 * [pd_impact_extrusion_of_aluminium,_deformation_stroke](pd_impact_extrusion_of_aluminium,_deformation_stroke) - Quantity: 0.33 kilogram - Database: ecoinvent-391-cutoff 
+
 Process:
 
 Chimaera (to be classified - put in process by default):
@@ -42,3 +43,5 @@ Chimaera (to be classified - put in process by default):
 
 ## Information
 
+  * Added by: Vincent Corlay (v.corlay@fr.merce.mee.com)
+  * From brightway example "excel_importer_example.xlsx"
