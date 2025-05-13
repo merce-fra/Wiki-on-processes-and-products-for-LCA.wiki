@@ -1,4 +1,4 @@
-# Product: pd_livebox_6_moatherboard
+# Product: pd_livebox_6_motherboard
 
 
 ## List of processes
