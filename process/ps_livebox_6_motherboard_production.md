@@ -30,6 +30,7 @@ Product:
 * [pd_NAND_flash_memory](pd_NAND_flash_memory) - Quantity: 4 unit - Database: Deux Ex Silicium 
 * [pd_Board-to-board_connectors](pd_Board-to-board_connectors) - Quantity: 1 unit - Database: Deux Ex Silicium 
 * [pd_Shielding_enclosure](pd_Shielding_enclosure) - Quantity: 1 unit - Database: Deux Ex Silicium 
+* [pd_printed_circuit_board](pd_printed_circuit_board) - Quantity: - Database: Deux Ex Silicium 
 
 Process:
 

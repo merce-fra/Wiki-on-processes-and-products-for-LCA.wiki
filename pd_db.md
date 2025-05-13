@@ -10,6 +10,7 @@
 
 * [pd_dell_3620_chassis](pd_dell_3620_chassis)
 * [pd_dell_3620_components](pd_dell_3620_components)
+* [pd_pd_dell_3620_components](pd_pd_dell_3620_components)
 * [pd_gpu](pd_gpu)
 * [pd_livebox_6_connectivity_components](pd_livebox_6_connectivity_components)
 * [pd_livebox_6_electronics_and_circuits_components](pd_livebox_6_electronics_and_circuits_components)
@@ -41,7 +42,6 @@
 * [pd_inductors](pd_inductors)
 * [pd_integrated_circuits](pd_integrated_circuits)
 * [pd_memory_ics](pd_memory_ics)
-* [pd_motherboard](pd_motherboard)
 * [pd_pcb](pd_pcb)
 * [pd_pcie_ram_slots](pd_pcie_ram_slots)
 * [pd_plug_inlet_and_outlet_for_computer_cable](pd_plug_inlet_and_outlet_for_computer_cable)

@@ -20,7 +20,7 @@
 
 
 Product:
-* [pd_motherboard](pd_motherboard) - Quantity: 1 unit - Database: Not specified
+* [pd_dell_3620_motherboard](pd_dell_3620_motherboard) - Quantity: 1 unit - Database: Not specified
 * [pd_gpu](pd_gpu) - Quantity: 1 unit - Database: Not specified
 * [pd_ram](pd_ram) - Quantity: 1 unit - Database: Not specified
 * [pd_hdd](pd_hdd) - Quantity: 1 unit - Database: Not specified
