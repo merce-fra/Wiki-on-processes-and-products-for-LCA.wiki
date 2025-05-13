@@ -13,7 +13,7 @@
 * [pd_gpu](pd_gpu)
 * [pd_livebox_6_connectivity_components](pd_livebox_6_connectivity_components)
 * [pd_livebox_6_electronics_and_circuits_components](pd_livebox_6_electronics_and_circuits_components)
-* [pd_livebox_6_motherboard](pd_livebox_6_moatherboard)
+* [pd_livebox_6_motherboard](pd_livebox_6_motherboard)
 * [pd_livebox_6_radioboard](pd_livebox_6_radioboard)
 * [pd_livebox_6_thermal_dissipation_components](pd_livebox_6_thermal_dissipation_components)
 * [pd_livebox_6_user_interface](pd_livebox_6_user_interface)
@@ -22,8 +22,6 @@
 * [pd_raspberry_pi4_revb_components](pd_raspberry_pi4_revb_components)
 * [pd_used_desktop_computer](pd_used_desktop_computer)
 * [pd_water_bottle](pd_water_bottle)
-* [pd_wastewater](pd_wastewater)
-* [pd_wastewater_unpolluted](pd_wastewater_unpolluted)
 
 ## Midstream
 
@@ -43,6 +41,7 @@
 * [pd_inductors](pd_inductors)
 * [pd_integrated_circuits](pd_integrated_circuits)
 * [pd_memory_ics](pd_memory_ics)
+* [pd_motherboard](pd_motherboard)
 * [pd_pcb](pd_pcb)
 * [pd_pcie_ram_slots](pd_pcie_ram_slots)
 * [pd_plug_inlet_and_outlet_for_computer_cable](pd_plug_inlet_and_outlet_for_computer_cable)
@@ -57,3 +56,5 @@
 * [pd_wafer](pd_wafer)
 * [pd_waste_packaging_paper](pd_waste_packaging_paper)
 * [pd_waste_polypropylene](pd_waste_polypropylene)
+* [pd_wastewater](pd_wastewater)
+* [pd_wastewater_unpolluted](pd_wastewater_unpolluted)

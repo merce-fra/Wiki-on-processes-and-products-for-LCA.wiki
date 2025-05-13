@@ -16,7 +16,7 @@
 ### Production
 
 
-* [pd_livebox_6_moatherboard](pd_livebox_6_moatherboard) - Quantity: None unit
+* [pd_livebox_6_motherboard](pd_livebox_6_motherboard) - Quantity: None unit
 
 
 ### Consumption
