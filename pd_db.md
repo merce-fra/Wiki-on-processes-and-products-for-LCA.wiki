@@ -22,6 +22,8 @@
 * [pd_raspberry_pi4_revb_components](pd_raspberry_pi4_revb_components)
 * [pd_used_desktop_computer](pd_used_desktop_computer)
 * [pd_water_bottle](pd_water_bottle)
+* [pd_wastewater](pd_wastewater)
+* [pd_wastewater_unpolluted](pd_wastewater_unpolluted)
 
 ## Midstream
 
@@ -55,5 +57,3 @@
 * [pd_wafer](pd_wafer)
 * [pd_waste_packaging_paper](pd_waste_packaging_paper)
 * [pd_waste_polypropylene](pd_waste_polypropylene)
-* [pd_wastewater](pd_wastewater)
-* [pd_wastewater_unpolluted](pd_wastewater_unpolluted)
