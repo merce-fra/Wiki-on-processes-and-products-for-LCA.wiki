@@ -10,7 +10,6 @@
 
 * [pd_dell_3620_chassis](pd_dell_3620_chassis)
 * [pd_dell_3620_components](pd_dell_3620_components)
-* [pd_pd_dell_3620_components](pd_pd_dell_3620_components)
 * [pd_gpu](pd_gpu)
 * [pd_livebox_6_connectivity_components](pd_livebox_6_connectivity_components)
 * [pd_livebox_6_electronics_and_circuits_components](pd_livebox_6_electronics_and_circuits_components)
@@ -18,6 +17,7 @@
 * [pd_livebox_6_radioboard](pd_livebox_6_radioboard)
 * [pd_livebox_6_thermal_dissipation_components](pd_livebox_6_thermal_dissipation_components)
 * [pd_livebox_6_user_interface](pd_livebox_6_user_interface)
+* [pd_pd_dell_3620_components](pd_pd_dell_3620_components)
 * [pd_ram](pd_ram)
 * [pd_raspberry_pi4_revb_chassis](pd_raspberry_pi4_revb_chassis)
 * [pd_raspberry_pi4_revb_components](pd_raspberry_pi4_revb_components)
@@ -36,6 +36,7 @@
 
 * [pd_connectors](pd_connectors)
 * [pd_db](pd_db)
+* [pd_dell_3620_motherboard](pd_dell_3620_motherboard)
 * [pd_die](pd_die)
 * [pd_electrolytic_capacitors](pd_electrolytic_capacitors)
 * [pd_ics](pd_ics)
