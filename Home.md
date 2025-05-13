@@ -4,7 +4,7 @@ A **product** can have multiple processes (e.g., due to regional or technical di
 A **process** defines the input and output products (technosphere flows) as well as consumed and emitted biosphere flows. For an electronic device, if no detailed data is available, the process can simply be the list of its main components.
 
 A page is either about a **product** (PD) or a **process** (PS).
-* Example of products: [pd_dell_3620_computer](pd_dell_3620_computer), [pd_livebox_6](pd_livebox_6), [pd_raspberry_pi4_revb](pd_raspberry_pi4_revb), [pd_water_bottle](pd_water_bottle), [pd_gpu](pd_gpu)
+* Example of products: [pd_dell_3620_computer](pd_dell_3620_computer), [pd_livebox_6](pd_livebox_6), [pd_raspberry_pi4_revb](pd_raspberry_pi4_revb), [pd_water_bottle](pd_water_bottle), [pd_gpu](pd_gpu), [pd_fairphone4](pd_fairphone4)
 * Example of processes: [ps_dell_3620_computer_loubet](ps_dell_3620_computer_loubet), [ps_livebox_6_production](ps_livebox_6_production), [ps_water_bottle_production](ps_water_bottle_production)
 
 The list of all products and processes can be found at the following pages :
