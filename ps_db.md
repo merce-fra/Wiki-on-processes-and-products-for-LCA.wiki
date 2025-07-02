@@ -2,9 +2,9 @@
 ## End products or processes
 
 * [ps_dell_3620_computer_loubet](ps_dell_3620_computer_loubet)
+* [ps_fairphone4_production](ps_fairphone4_production)
 * [ps_livebox_6_production](ps_livebox_6_production)
 * [ps_raspberry_pi4_revb](ps_raspberry_pi4_revb)
-* [ps_fairphone4_production](ps_fairphone4_production)
 
 ## Downstream
 
@@ -47,3 +47,4 @@
 ## To be classified
 
 * [ps_db](ps_db)
+* [ps_slitting_of_anode_foil_zhang](ps_slitting_of_anode_foil_zhang)
