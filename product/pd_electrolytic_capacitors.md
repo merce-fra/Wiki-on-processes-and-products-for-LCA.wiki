@@ -4,7 +4,8 @@
 
 ## List of processes
 
-  * Ecoinvent: market for capacitor_electrolyte_type_<2cm_height | GLO
+* Ecoinvent: market for capacitor_electrolyte_type_<2cm_height | GLO
+* [ps_aging_and_inspection_zhang](ps_aging_and_inspection_zhang)
 
 
 ## May be similar to the following products

@@ -1,0 +1,12 @@
+# Product: pd_al_scraps
+
+
+
+## List of processes
+
+* [ps_production_of_al_blank_foil_anode_zhang](ps_production_of_al_blank_foil_anode_zhang)
+* [ps_production_of_al_blank_foil_cathode_zhang](ps_production_of_al_blank_foil_cathode_zhang)
+
+
+## May be similar to the following products
+
