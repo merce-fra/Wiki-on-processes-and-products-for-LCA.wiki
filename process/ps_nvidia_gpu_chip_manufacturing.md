@@ -15,7 +15,7 @@
 ## Model
 
 
-  * parameter: architecture = Pascal
+  * parameter: architecture == Pascal
     * parameters_matching:
       * defect_density: 0.05
       * technology_node: 16 #is actually 14 for 2 chips, and 16 for 4 chips.
@@ -23,13 +23,13 @@
         * TW: 1
       * area: 0.13184623155305694*cuda_core + 21.707425626610416
 
-  * parameter: architecture = Maxwell
-      parameters_matching:
-        defect_density: 0.02
-        technology_node: 28
-        fab_location:
-          TW: 1
-        area: 0.1889809692866578*cuda_core + 19.47688243064738
+  * parameter: architecture == Maxwell
+    * parameters_matching:
+      * defect_density: 0.02
+      * technology_node: 28
+      * fab_location:
+        * TW: 1
+      * area: 0.1889809692866578*cuda_core + 19.47688243064738
 
 
 ## Technosphere Flow
