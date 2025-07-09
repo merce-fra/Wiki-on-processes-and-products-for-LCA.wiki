@@ -8,14 +8,16 @@
 
 ## Parameters
 
-  * area
+  * area 
+  * defect_density
   * fab_location
-  * masks
+  * technology_node
 
 
 ## Model
 
-  * amount: "1/(300*3.14159*((300/(4*area))-(1/(sqrt(2*area)))))"
+  * masks: 137.24 * pow(technology_node, -0.317)
+  * amount: 1/pow((1-exp(-defect_density*area))/(defect_density*area), 2)
 
 
 ## Technosphere Flow
@@ -29,7 +31,7 @@
 ### Consumption
 
 Process:
-* [ps_logic_die_manufacturing](ps_logic_die_manufacturing) - Parameters: fab_location, masks - Quantity: None - Database: Not specified
+* [ps_logic_die_manufacturing](ps_logic_die_manufacturing) - parameters: area, fab_location, masks - Quantity: None - Database: Not specified
 
 Chimaera (to be classified - put in process by default):
 

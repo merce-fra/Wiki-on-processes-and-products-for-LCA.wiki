@@ -6,6 +6,20 @@
 
 
 
+## Parameters
+
+  * cuda_core
+  * architecture
+  * energy_per_inference
+  * inference_per_day
+  * lifespan
+  * usage_location
+
+
+## Models
+
+  * inference = f(inference_per_day,lifespan)
+
 
 ## Technosphere Flow
 
@@ -19,8 +33,8 @@
 ### Consumption
 
 Process:
-* [ps_ai_use_phase](ps_ai_use_phase) - Quantity: None - Database: Not specified
-* [ps_nvidia_gpu_chip_manufacturing](ps_nvidia_gpu_chip_manufacturing) - Quantity: None - Database: Not specified
+* [ps_ai_use_phase](ps_ai_use_phase) - parameters: energy_per_inference, inference, usage_location - Quantity: None - Database: Not specified
+* [ps_nvidia_gpu_chip_manufacturing](ps_nvidia_gpu_chip_manufacturing) - parameters: architecture, cuda_core - Quantity: None - Database: Not specified
 
 Chimaera (to be classified - put in process by default):
 

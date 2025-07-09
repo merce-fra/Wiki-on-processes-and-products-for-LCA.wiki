@@ -6,6 +6,14 @@
 
 
 
+## Parameters
+
+  * usage_location
+
+
+## Models
+
+
 
 ## Technosphere Flow
 
@@ -18,7 +26,7 @@
 ### Consumption
 
 Process:
-* [ps_electricity_no_ei](ps_electricity_no_ei) - Quantity: None - Database: Not specified
+* [ps_electricity_no_ei](ps_electricity_no_ei) - Parameters: usage_location - Quantity: None - Database: Not specified
 
 Chimaera (to be classified - put in process by default):
 
