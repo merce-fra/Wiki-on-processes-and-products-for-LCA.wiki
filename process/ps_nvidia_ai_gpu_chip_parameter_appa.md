@@ -31,5 +31,5 @@ Chimaera (to be classified - put in process by default):
 
 ## Information
 
-* Added by: Maxime Peralta
-* From reference: https://appalca.github.io/in_depth/appa_build_in_depth.html
+  * Added by: Vincent Corlay
+  * From reference: https://appalca.github.io/in_depth/appa_build_in_depth.html
