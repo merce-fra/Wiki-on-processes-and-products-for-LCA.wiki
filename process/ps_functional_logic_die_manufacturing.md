@@ -14,7 +14,7 @@
   * technology_node
 
 
-## Model
+## Models
 
   * masks: 137.24 * pow(technology_node, -0.317)
 
