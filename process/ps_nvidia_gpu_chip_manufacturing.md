@@ -16,12 +16,12 @@
 
 
   * parameter: architecture = Pascal
-      parameters_matching:
-              defect_density: 0.05
-              technology_node: 16 #is actually 14 for 2 chips, and 16 for 4 chips.
-              fab_location:
-                TW: 1
-              area: 0.13184623155305694*cuda_core + 21.707425626610416
+    * parameters_matching:
+      * defect_density: 0.05
+      * technology_node: 16 #is actually 14 for 2 chips, and 16 for 4 chips.
+      * fab_location:
+        * TW: 1
+      * area: 0.13184623155305694*cuda_core + 21.707425626610416
 
   * parameter: architecture = Maxwell
       parameters_matching:
