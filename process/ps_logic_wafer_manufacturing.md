@@ -1,0 +1,44 @@
+# Process: ps_logic_wafer_manufacturing
+
+
+
+## Characteristics
+
+
+
+## Parameters
+
+  * fab_location
+  * masks
+
+
+## Model
+
+
+
+## Technosphere Flow
+
+
+
+### Production
+
+
+
+### Consumption
+
+Process:
+
+Chimaera (to be classified - put in process by default):
+
+
+## Biosphere Flow
+
+
+
+## Impact
+
+  * amount: (0.049*masks + 0.3623) * 3.14159 * pow(15, 2) #impact originally is per cm², and we want it per 300 mm wafer
+
+
+## Information
+
