@@ -47,9 +47,9 @@ Process:
             * fab_location:
               * TW: 1
             * area: 0.1889809692866578*cuda_core + 19.47688243064738
-      * parameters: architecture=architecture, area,  defect_density, fab_location, technology_node 
-      * Quantity: None 
-      * Database: Not specified
+    * parameters: architecture=architecture, area,  defect_density, fab_location, technology_node 
+    * Quantity: None 
+    * Database: Not specified
 
 Chimaera (to be classified - put in process by default):
 
