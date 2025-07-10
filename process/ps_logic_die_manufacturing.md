@@ -13,9 +13,8 @@
   * masks
 
 
-## Model
+## Global Models (used by several process)
 
-  * amount: 1/pow((1-exp(-defect_density*area))/(defect_density*area), 2)
 
 
 ## Technosphere Flow
@@ -29,7 +28,10 @@
 ### Consumption
 
 Process:
-* [ps_logic_wafer_manufacturing](ps_logic_wafer_manufacturing) - parameters: fab_location, masks - Quantity: None - Database: Not specified
+* [ps_logic_wafer_manufacturing](ps_logic_wafer_manufacturing) 
+    * parameters: fab_location, masks 
+    * Quantity: 1/pow((1-exp(-defect_density*area))/(defect_density*area), 2) 
+    * Database: Not specified
 
 Chimaera (to be classified - put in process by default):
 
@@ -38,7 +40,7 @@ Chimaera (to be classified - put in process by default):
 
 
 
-## Information
+## Information Flow
 
   * Added by: Vincent Corlay
   * From reference: https://appalca.github.io/in_depth/appa_build_in_depth.html

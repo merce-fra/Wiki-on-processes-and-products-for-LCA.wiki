@@ -12,7 +12,7 @@
   * masks
 
 
-## Model
+## Global Models (used by several process)
 
 
 
@@ -35,9 +35,11 @@ Chimaera (to be classified - put in process by default):
 
 
 
-## Impact
+## Impact Flow
 
-  * amount: (0.049*masks + 0.3623) * 3.14159 * pow(15, 2) #impact originally is per cm², and we want it per 300 mm wafer
+  * Category: "('EF v3.0', 'climate change', 'global warming potential (GWP100)')_technosphere_proxy"
+    * Amount: (0.049*masks + 0.3623) * 3.14159 * pow(15, 2) #impact originally is per cm², and we want it per 300 mm wafer
+  
 
 
 ## Information

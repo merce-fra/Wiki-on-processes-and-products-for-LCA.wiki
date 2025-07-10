@@ -14,23 +14,7 @@
   * technology_node
 
 
-## Model
-
-  * IF architecture == Pascal
-      * parameters_matching:
-        * defect_density: 0.05
-        * technology_node: 16 #is actually 14 for 2 chips, and 16 for 4 chips.
-        * fab_location:
-          * TW: 1
-        * area: 0.13184623155305694*cuda_core + 21.707425626610416
-
-  * IF architecture == Maxwell
-    * parameters_matching:
-      * defect_density: 0.02
-      * technology_node: 28
-      * fab_location:
-        * TW: 1
-      * area: 0.1889809692866578*cuda_core + 19.47688243064738
+## Global Models (used by several process)
 
 
 
@@ -46,7 +30,26 @@
 ### Consumption
 
 Process:
-* [ps_functional_logic_die_manufacturing](ps_functional_logic_die_manufacturing) - parameters: area,  defect_density, fab_location, technology_node - Quantity: None - Database: Not specified
+* [ps_functional_logic_die_manufacturing](ps_functional_logic_die_manufacturing)
+    * Local model: 
+      * IF architecture == Pascal
+        * parameters_matching:
+          * defect_density: 0.05
+          * technology_node: 16 #is actually 14 for 2 chips, and 16 for 4 chips.
+          * fab_location:
+            * TW: 1
+          * area: 0.13184623155305694*cuda_core + 21.707425626610416
+
+        * IF architecture == Maxwell
+          * parameters_matching:
+            * defect_density: 0.02
+            * technology_node: 28
+            * fab_location:
+              * TW: 1
+            * area: 0.1889809692866578*cuda_core + 19.47688243064738
+      * parameters: architecture=architecture, area,  defect_density, fab_location, technology_node 
+      * Quantity: None 
+      * Database: Not specified
 
 Chimaera (to be classified - put in process by default):
 

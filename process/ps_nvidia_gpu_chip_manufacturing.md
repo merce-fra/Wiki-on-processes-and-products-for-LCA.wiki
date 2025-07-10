@@ -12,10 +12,8 @@
   * architecture
 
 
-## Models
+## Global Models (used by several process)
 
-
-  * leads = f(cuda_core, architecture)
 
 
 ## Technosphere Flow
@@ -30,7 +28,13 @@
 
 Process:
 * [ps_nvidia_gpu_die_manufacturing](ps_nvidia_gpu_die_manufacturing) - Parameters: architecture, cuda_core - Quantity: None - Database: Not specified
-* [ps_bga_package_manufacturing](ps_bga_package_manufacturing) - Parameters: leads - Quantity: None - Database: Not specified
+* [ps_bga_package_manufacturing](ps_bga_package_manufacturing) 
+    * Local model:
+      * leads = f(cuda_core, architecture)
+    * Parameters: leads 
+    * Quantity: None 
+    * Database: Not specified
+
 
 Chimaera (to be classified - put in process by default):
 
