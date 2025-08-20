@@ -1,7 +1,6 @@
 # Process: ps_fairphone4_production
 
 
-
 ## Characteristics
 
 
@@ -10,7 +9,6 @@
 
 
 ## Technosphere Flow
-
 
 
 ### Production
@@ -47,16 +45,14 @@ Chimaera (to be classified):
 
 
 
-
 ## Biosphere Flow
-
 
 
 
 
 ## Information
 
-  * Source file: Fairphone_4.xlsx
+
+ * Source file: Fairphone_4.xlsx
   * Added by: Vincent Corlay (v.corlay@fr.merce.mee.com)
   * From document: "LIFE CYCLE ASSESSMENT OF THE FAIRPHONE 4", by David Sánchez, Marina Proske, Sarah-Jane Bau https://www.fairphone.com/wp-content/uploads/2022/07/Fairphone-4-Life-Cycle-Assessment-22.pdf
-
