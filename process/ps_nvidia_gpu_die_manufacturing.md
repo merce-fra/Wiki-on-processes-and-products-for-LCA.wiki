@@ -9,7 +9,7 @@
 ## Parameters
 
   * cuda_core
-  * architecture
+  * architecture 
 
 
 ## Global Models (used by several process)
