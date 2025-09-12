@@ -11,6 +11,6 @@ The list of all products and processes can be found at the following pages :
 * Products: [pd_db](pd_db)
 * Processes: [ps_db](ps_db)
 
-Example of dependency tree for the product [pd_dell_3620_computer](pd_dell_3620_computer) generetaed with the script `build_lca_tree.py`:
+Example of dependency tree for the product [pd_dell_3620_computer](pd_dell_3620_computer) generated with the script `build_lca_tree.py` (click [here](out_tree/graph_pd_dell_3620_computer.png) to see the source image).
 
-[Dependency tree for the product pd_dell_3620_computer](out_tree/graph_pd_dell_3620_computer.png)
+![Dependency tree for the product pd_dell_3620_computer](out_tree/graph_pd_dell_3620_computer.png)
