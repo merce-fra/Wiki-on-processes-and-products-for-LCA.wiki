@@ -10,3 +10,7 @@ A page is either about a **product** (PD) or a **process** (PS).
 The list of all products and processes can be found at the following pages :
 * Products: [pd_db](pd_db)
 * Processes: [ps_db](ps_db)
+
+Example of dependency tree for the product [pd_dell_3620_computer](pd_dell_3620_computer):
+
+[Dependency tree for the product pd_dell_3620_computer](out_tree/graph_pd_dell_3620_computer.png)
