@@ -35,7 +35,9 @@ Chimaera (to be classified - put in process by default):
 
 ## Biosphere Flow
 
-
+## Original root product and process nodes
+* Product: [pd_dell_3620_computer](pd_dell_3620_computer)
+* Process: [ps_dell_3620_computer_loubet](ps_dell_3620_computer_loubet)
 
 ## Information
 

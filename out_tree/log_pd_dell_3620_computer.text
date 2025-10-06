@@ -1,6 +1,6 @@
-script_dir: C:\projects_git\FY25\wiki-on-processes-and-products-for-LCA.wiki
-repo_root: C:\projects_git\FY25\Wiki-on-processes-and-products-for-LCA.wiki
-cwd: C:\projects_git\FY25
+script_dir: C:\projects_git\FY25\LCA\wiki-on-processes-and-products-for-LCA.wiki
+repo_root: C:\projects_git\FY25\LCA\Wiki-on-processes-and-products-for-LCA.wiki
+cwd: C:\projects_git\FY25\LCA
 root_id: pd_dell_3620_computer
 nodes_indexed: 205
 products_found: 104

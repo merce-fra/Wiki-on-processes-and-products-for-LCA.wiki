@@ -1,0 +1,2484 @@
+{
+  "id": "pd_dell_3620_computer",
+  "type": "product",
+  "title": "Product: pd_dell_3620_computer",
+  "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_dell_3620_computer.md",
+  "children": [
+    {
+      "rel": "produced_by",
+      "source": "pd_dell_3620_computer",
+      "target": "ps_dell_3620_computer_loubet",
+      "quantity": null,
+      "unit": null,
+      "database": null,
+      "child": {
+        "id": "ps_dell_3620_computer_loubet",
+        "type": "process",
+        "title": "Process: ps_dell_3620_computer_loubet",
+        "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_dell_3620_computer_loubet.md",
+        "children": [
+          {
+            "rel": "produces",
+            "source": "ps_dell_3620_computer_loubet",
+            "target": "pd_dell_3620_computer",
+            "quantity": null,
+            "unit": null,
+            "database": null,
+            "child": {
+              "id": "pd_dell_3620_computer",
+              "type": "product",
+              "title": "Product: pd_dell_3620_computer",
+              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_dell_3620_computer.md",
+              "children": [],
+              "cycle": true
+            }
+          },
+          {
+            "rel": "consumes_product",
+            "source": "ps_dell_3620_computer_loubet",
+            "target": "pd_dell_3620_components",
+            "quantity": null,
+            "unit": null,
+            "database": "Not specified",
+            "child": {
+              "id": "pd_dell_3620_components",
+              "type": "product",
+              "title": "Product: pd_dell_3620_components",
+              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_dell_3620_components.md",
+              "children": [
+                {
+                  "rel": "produced_by",
+                  "source": "pd_dell_3620_components",
+                  "target": "ps_dell_3620_components",
+                  "quantity": null,
+                  "unit": null,
+                  "database": null,
+                  "child": {
+                    "id": "ps_dell_3620_components",
+                    "type": "process",
+                    "title": "Process: ps_dell_3620_components",
+                    "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_dell_3620_components.md",
+                    "children": [
+                      {
+                        "rel": "produces",
+                        "source": "ps_dell_3620_components",
+                        "target": "pd_dell_3620_components",
+                        "quantity": null,
+                        "unit": null,
+                        "database": null,
+                        "child": {
+                          "id": "pd_dell_3620_components",
+                          "type": "product",
+                          "title": "Product: pd_dell_3620_components",
+                          "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_dell_3620_components.md",
+                          "children": [],
+                          "cycle": true
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_components",
+                        "target": "pd_dell_3620_motherboard",
+                        "quantity": 1.0,
+                        "unit": "unit",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_dell_3620_motherboard",
+                          "type": "product",
+                          "title": "Product: pd_dell_3620_motherboard",
+                          "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_dell_3620_motherboard.md",
+                          "children": [
+                            {
+                              "rel": "produced_by",
+                              "source": "pd_dell_3620_motherboard",
+                              "target": "ps_dell_3620_motherboard_loubet",
+                              "quantity": null,
+                              "unit": null,
+                              "database": null,
+                              "child": {
+                                "id": "ps_dell_3620_motherboard_loubet",
+                                "type": "process",
+                                "title": "Process: ps_dell_3620_motherboard_loubet",
+                                "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_dell_3620_motherboard_loubet.md",
+                                "children": [
+                                  {
+                                    "rel": "produces",
+                                    "source": "ps_dell_3620_motherboard_loubet",
+                                    "target": "pd_dell_3620_motherboard",
+                                    "quantity": null,
+                                    "unit": null,
+                                    "database": null,
+                                    "child": {
+                                      "id": "pd_dell_3620_motherboard",
+                                      "type": "product",
+                                      "title": "Product: pd_dell_3620_motherboard",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_dell_3620_motherboard.md",
+                                      "children": [],
+                                      "cycle": true
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_dell_3620_motherboard_loubet",
+                                    "target": "pd_processor",
+                                    "quantity": 6.8,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_processor",
+                                      "type": "product",
+                                      "title": "Product: pd_processor",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_processor.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_processor",
+                                          "target": "ps_ecoinvent__market_for_integrated_circuit__logic_type___integrated_circuit__logic_type___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_integrated_circuit__logic_type___integrated_circuit__logic_type___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_integrated_circuit__logic_type___integrated_circuit__logic_type___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_dell_3620_motherboard_loubet",
+                                    "target": "pd_wafer",
+                                    "quantity": 64.0,
+                                    "unit": "mm2",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_wafer",
+                                      "type": "product",
+                                      "title": "Product: pd_wafer",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_wafer.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_wafer",
+                                          "target": "ps_ecoinvent__market_for_wafer__fabricated__for_integrated_circuit___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_wafer__fabricated__for_integrated_circuit___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_wafer__fabricated__for_integrated_circuit___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_dell_3620_motherboard_loubet",
+                                    "target": "pd_electrolytic_capacitors",
+                                    "quantity": 54.2,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_electrolytic_capacitors",
+                                      "type": "product",
+                                      "title": "Product: pd_electrolytic_capacitors",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_electrolytic_capacitors.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_electrolytic_capacitors",
+                                          "target": "ps_ecoinvent__market_for_capacitor_electrolyte_type__2cm_height___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_capacitor_electrolyte_type__2cm_height___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_capacitor_electrolyte_type__2cm_height___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        },
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_electrolytic_capacitors",
+                                          "target": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                            "type": "process",
+                                            "title": "Process: ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                            "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_electrolytic_capacitors_aging_and_inspection_zhang.md",
+                                            "children": [
+                                              {
+                                                "rel": "produces",
+                                                "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                                "target": "pd_electrolytic_capacitors",
+                                                "quantity": 1728.0,
+                                                "unit": "pcs",
+                                                "database": "Not specified",
+                                                "child": {
+                                                  "id": "pd_electrolytic_capacitors",
+                                                  "type": "product",
+                                                  "title": "Product: pd_electrolytic_capacitors",
+                                                  "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_electrolytic_capacitors.md",
+                                                  "children": [],
+                                                  "cycle": true
+                                                }
+                                              },
+                                              {
+                                                "rel": "produces",
+                                                "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                                "target": "pd_electrolytic_capacitors_waste",
+                                                "quantity": 72.0,
+                                                "unit": "pcs",
+                                                "database": "Not specified",
+                                                "child": {
+                                                  "id": "pd_electrolytic_capacitors_waste",
+                                                  "type": "product",
+                                                  "title": "Product: pd_electrolytic_capacitors_waste",
+                                                  "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_electrolytic_capacitors_waste.md",
+                                                  "children": [
+                                                    {
+                                                      "rel": "produced_by",
+                                                      "source": "pd_electrolytic_capacitors_waste",
+                                                      "target": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                                      "quantity": null,
+                                                      "unit": null,
+                                                      "database": null,
+                                                      "child": {
+                                                        "id": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                                        "type": "process",
+                                                        "title": "Process: ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                                        "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_electrolytic_capacitors_aging_and_inspection_zhang.md",
+                                                        "children": [],
+                                                        "cycle": true
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "rel": "consumes_product",
+                                                "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                                "target": "pd_capacitors_before_aging",
+                                                "quantity": 1800.0,
+                                                "unit": "pcs",
+                                                "database": "Not specified",
+                                                "child": {
+                                                  "id": "pd_capacitors_before_aging",
+                                                  "type": "product",
+                                                  "title": "Product: pd_capacitors_before_aging",
+                                                  "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_capacitors_before_aging.md",
+                                                  "children": [
+                                                    {
+                                                      "rel": "produced_by",
+                                                      "source": "pd_capacitors_before_aging",
+                                                      "target": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                      "quantity": null,
+                                                      "unit": null,
+                                                      "database": null,
+                                                      "child": {
+                                                        "id": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                        "type": "process",
+                                                        "title": "Process: ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                        "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_electrolytic_capacitors_assembly_including_sleeving_zhang.md",
+                                                        "children": [
+                                                          {
+                                                            "rel": "produces",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_capacitors_before_aging",
+                                                            "quantity": 980.1,
+                                                            "unit": "pcs",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_capacitors_before_aging",
+                                                              "type": "product",
+                                                              "title": "Product: pd_capacitors_before_aging",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_capacitors_before_aging.md",
+                                                              "children": [],
+                                                              "cycle": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "produces",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_capacitors_waste",
+                                                            "quantity": 19.9,
+                                                            "unit": "pcs",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_capacitors_waste",
+                                                              "type": "product",
+                                                              "title": "Product: pd_capacitors_waste",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_capacitors_waste.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes_product",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_elements_before_assembly",
+                                                            "quantity": 1000.0,
+                                                            "unit": "pcs",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_elements_before_assembly",
+                                                              "type": "product",
+                                                              "title": "Product: pd_elements_before_assembly",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_elements_before_assembly.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes_product",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_sealing_cover",
+                                                            "quantity": 2.37,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_sealing_cover",
+                                                              "type": "product",
+                                                              "title": "pd_sealing_cover",
+                                                              "path": null,
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes_product",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_can",
+                                                            "quantity": 9.46,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_can",
+                                                              "type": "product",
+                                                              "title": "pd_can",
+                                                              "path": null,
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes_product",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_rivet",
+                                                            "quantity": 0.06,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_rivet",
+                                                              "type": "product",
+                                                              "title": "pd_rivet",
+                                                              "path": null,
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes_product",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_terminal",
+                                                            "quantity": 0.15,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_terminal",
+                                                              "type": "product",
+                                                              "title": "pd_terminal",
+                                                              "path": null,
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes_product",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_sleeve",
+                                                            "quantity": 0.961,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_sleeve",
+                                                              "type": "product",
+                                                              "title": "pd_sleeve",
+                                                              "path": null,
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes_product",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_electricity",
+                                                            "quantity": 1.389,
+                                                            "unit": "kWh",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_electricity",
+                                                              "type": "product",
+                                                              "title": "Product: pd_electricity",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_electricity.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          }
+                                                        ]
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "rel": "consumes_product",
+                                                "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                                "target": "pd_electricity",
+                                                "quantity": 71.036,
+                                                "unit": "kWh",
+                                                "database": "Not specified",
+                                                "child": {
+                                                  "id": "pd_electricity",
+                                                  "type": "product",
+                                                  "title": "Product: pd_electricity",
+                                                  "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_electricity.md",
+                                                  "children": [
+                                                    {
+                                                      "rel": "produced_by",
+                                                      "source": "pd_electricity",
+                                                      "target": "ps_slitting_of_cathode_foil_zhang",
+                                                      "quantity": null,
+                                                      "unit": null,
+                                                      "database": null,
+                                                      "child": {
+                                                        "id": "ps_slitting_of_cathode_foil_zhang",
+                                                        "type": "process",
+                                                        "title": "Process: ps_slitting_of_cathode_foil_zhang",
+                                                        "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_slitting_of_cathode_foil_zhang.md",
+                                                        "children": [
+                                                          {
+                                                            "rel": "produces",
+                                                            "source": "ps_slitting_of_cathode_foil_zhang",
+                                                            "target": "pd_al_coil_of_0.05mm_cathode_etcthed_foil",
+                                                            "quantity": 373.885,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_al_coil_of_0.05mm_cathode_etcthed_foil",
+                                                              "type": "product",
+                                                              "title": "Product: pd_al_coil_of_0.05mm_cathode_etcthed_foil",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_al_coil_of_0.05mm_cathode_etcthed_foil.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "produces",
+                                                            "source": "ps_slitting_of_cathode_foil_zhang",
+                                                            "target": "pd_electricity",
+                                                            "quantity": 1.812,
+                                                            "unit": "kWh",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_electricity",
+                                                              "type": "product",
+                                                              "title": "Product: pd_electricity",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_electricity.md",
+                                                              "children": [],
+                                                              "cycle": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes",
+                                                            "source": "ps_slitting_of_cathode_foil_zhang",
+                                                            "target": "pd_cathode_etched_foil",
+                                                            "quantity": 361.173,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_cathode_etched_foil",
+                                                              "type": "product",
+                                                              "title": "Product: pd_cathode_etched_foil",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_cathode_etched_foil.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes",
+                                                            "source": "ps_slitting_of_cathode_foil_zhang",
+                                                            "target": "pd_scraps_of_cathode_etched_foil",
+                                                            "quantity": 12.712,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_scraps_of_cathode_etched_foil",
+                                                              "type": "product",
+                                                              "title": "Product: pd_scraps_of_cathode_etched_foil",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_scraps_of_cathode_etched_foil.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          }
+                                                        ]
+                                                      }
+                                                    },
+                                                    {
+                                                      "rel": "produced_by",
+                                                      "source": "pd_electricity",
+                                                      "target": "ps_slitting_of_separator_paper_zhang",
+                                                      "quantity": null,
+                                                      "unit": null,
+                                                      "database": null,
+                                                      "child": {
+                                                        "id": "ps_slitting_of_separator_paper_zhang",
+                                                        "type": "process",
+                                                        "title": "Process: ps_slitting_of_separator_paper_zhang",
+                                                        "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_slitting_of_separator_paper_zhang.md",
+                                                        "children": [
+                                                          {
+                                                            "rel": "produces",
+                                                            "source": "ps_slitting_of_separator_paper_zhang",
+                                                            "target": "pd_separator_paper_coil",
+                                                            "quantity": 115.488,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_separator_paper_coil",
+                                                              "type": "product",
+                                                              "title": "Product: pd_separator_paper_coil",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_separator_paper_coil.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "produces",
+                                                            "source": "ps_slitting_of_separator_paper_zhang",
+                                                            "target": "pd_electricity",
+                                                            "quantity": 1.83,
+                                                            "unit": "kWh",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_electricity",
+                                                              "type": "product",
+                                                              "title": "Product: pd_electricity",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_electricity.md",
+                                                              "children": [],
+                                                              "cycle": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes",
+                                                            "source": "ps_slitting_of_separator_paper_zhang",
+                                                            "target": "pd_separator_paper",
+                                                            "quantity": 110.868,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_separator_paper",
+                                                              "type": "product",
+                                                              "title": "Product: pd_separator_paper",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_separator_paper.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes",
+                                                            "source": "ps_slitting_of_separator_paper_zhang",
+                                                            "target": "pd_scraps_of_separator_paper",
+                                                            "quantity": 4.62,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_scraps_of_separator_paper",
+                                                              "type": "product",
+                                                              "title": "Product: pd_scraps_of_separator_paper",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_scraps_of_separator_paper.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          }
+                                                        ]
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_dell_3620_motherboard_loubet",
+                                    "target": "pd_smd",
+                                    "quantity": 91.5,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_smd",
+                                      "type": "product",
+                                      "title": "Product: pd_smd",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_smd.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_smd",
+                                          "target": "ps_ecoinvent__market_for_capacitor_for_surface_mounting___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_capacitor_for_surface_mounting___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_capacitor_for_surface_mounting___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_dell_3620_motherboard_loubet",
+                                    "target": "pd_inductors",
+                                    "quantity": 17.0,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_inductors",
+                                      "type": "product",
+                                      "title": "Product: pd_inductors",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_inductors.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_inductors",
+                                          "target": "ps_ecoinvent__market_for_inductor_low_value_multilayer_chip___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_inductor_low_value_multilayer_chip___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_inductor_low_value_multilayer_chip___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_dell_3620_motherboard_loubet",
+                                    "target": "pd_integrated_circuits",
+                                    "quantity": 50.0,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_integrated_circuits",
+                                      "type": "product",
+                                      "title": "Product: pd_integrated_circuits",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_integrated_circuits.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_integrated_circuits",
+                                          "target": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_dell_3620_motherboard_loubet",
+                                    "target": "pd_printed_circuit_board",
+                                    "quantity": 67081.0,
+                                    "unit": "mm2",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_printed_circuit_board",
+                                      "type": "product",
+                                      "title": "Product: pd_printed_circuit_board",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_printed_circuit_board.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_printed_circuit_board",
+                                          "target": "ps_ecoinvent__market_for_printed_wiring_board__for_surface_mounting__pb_free_surface___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_printed_wiring_board__for_surface_mounting__pb_free_surface___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_printed_wiring_board__for_surface_mounting__pb_free_surface___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        },
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_printed_circuit_board",
+                                          "target": "ps_ecoinvent__market_for_mounting__surface_mount_technology__pb_free_solder___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_mounting__surface_mount_technology__pb_free_solder___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_mounting__surface_mount_technology__pb_free_solder___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_dell_3620_motherboard_loubet",
+                                    "target": "pd_pcie_ram_slots",
+                                    "quantity": 81.2,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_pcie_ram_slots",
+                                      "type": "product",
+                                      "title": "Product: pd_pcie_ram_slots",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_pcie_ram_slots.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_pcie_ram_slots",
+                                          "target": "ps_ecoinvent__market_for_electric_connector__peripheral_component_interconnect_buss___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_electric_connector__peripheral_component_interconnect_buss___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_electric_connector__peripheral_component_interconnect_buss___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_dell_3620_motherboard_loubet",
+                                    "target": "pd_remaining_connectors",
+                                    "quantity": 182.0,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_remaining_connectors",
+                                      "type": "product",
+                                      "title": "Product: pd_remaining_connectors",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_remaining_connectors.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_remaining_connectors",
+                                          "target": "ps_ecoinvent__market_for_electric_connector__peripheral_type_buss___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_electric_connector__peripheral_type_buss___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_electric_connector__peripheral_type_buss___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_components",
+                        "target": "pd_gpu",
+                        "quantity": 1.0,
+                        "unit": "unit",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_gpu",
+                          "type": "product",
+                          "title": "Product: pd_gpu",
+                          "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_gpu.md",
+                          "children": [
+                            {
+                              "rel": "produced_by",
+                              "source": "pd_gpu",
+                              "target": "ps_gpu_loubet",
+                              "quantity": null,
+                              "unit": null,
+                              "database": null,
+                              "child": {
+                                "id": "ps_gpu_loubet",
+                                "type": "process",
+                                "title": "Process: ps_gpu_loubet",
+                                "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_gpu_loubet.md",
+                                "children": [
+                                  {
+                                    "rel": "produces",
+                                    "source": "ps_gpu_loubet",
+                                    "target": "pd_gpu",
+                                    "quantity": null,
+                                    "unit": null,
+                                    "database": null,
+                                    "child": {
+                                      "id": "pd_gpu",
+                                      "type": "product",
+                                      "title": "Product: pd_gpu",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_gpu.md",
+                                      "children": [],
+                                      "cycle": true
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_gpu_loubet",
+                                    "target": "pd_electrolytic_capacitors",
+                                    "quantity": 5.2,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_electrolytic_capacitors",
+                                      "type": "product",
+                                      "title": "Product: pd_electrolytic_capacitors",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_electrolytic_capacitors.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_electrolytic_capacitors",
+                                          "target": "ps_ecoinvent__market_for_capacitor_electrolyte_type__2cm_height___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_capacitor_electrolyte_type__2cm_height___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_capacitor_electrolyte_type__2cm_height___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        },
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_electrolytic_capacitors",
+                                          "target": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                            "type": "process",
+                                            "title": "Process: ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                            "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_electrolytic_capacitors_aging_and_inspection_zhang.md",
+                                            "children": [
+                                              {
+                                                "rel": "produces",
+                                                "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                                "target": "pd_electrolytic_capacitors",
+                                                "quantity": 1728.0,
+                                                "unit": "pcs",
+                                                "database": "Not specified",
+                                                "child": {
+                                                  "id": "pd_electrolytic_capacitors",
+                                                  "type": "product",
+                                                  "title": "Product: pd_electrolytic_capacitors",
+                                                  "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_electrolytic_capacitors.md",
+                                                  "children": [],
+                                                  "cycle": true
+                                                }
+                                              },
+                                              {
+                                                "rel": "produces",
+                                                "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                                "target": "pd_electrolytic_capacitors_waste",
+                                                "quantity": 72.0,
+                                                "unit": "pcs",
+                                                "database": "Not specified",
+                                                "child": {
+                                                  "id": "pd_electrolytic_capacitors_waste",
+                                                  "type": "product",
+                                                  "title": "Product: pd_electrolytic_capacitors_waste",
+                                                  "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_electrolytic_capacitors_waste.md",
+                                                  "children": [
+                                                    {
+                                                      "rel": "produced_by",
+                                                      "source": "pd_electrolytic_capacitors_waste",
+                                                      "target": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                                      "quantity": null,
+                                                      "unit": null,
+                                                      "database": null,
+                                                      "child": {
+                                                        "id": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                                        "type": "process",
+                                                        "title": "Process: ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                                        "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_electrolytic_capacitors_aging_and_inspection_zhang.md",
+                                                        "children": [],
+                                                        "cycle": true
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "rel": "consumes_product",
+                                                "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                                "target": "pd_capacitors_before_aging",
+                                                "quantity": 1800.0,
+                                                "unit": "pcs",
+                                                "database": "Not specified",
+                                                "child": {
+                                                  "id": "pd_capacitors_before_aging",
+                                                  "type": "product",
+                                                  "title": "Product: pd_capacitors_before_aging",
+                                                  "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_capacitors_before_aging.md",
+                                                  "children": [
+                                                    {
+                                                      "rel": "produced_by",
+                                                      "source": "pd_capacitors_before_aging",
+                                                      "target": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                      "quantity": null,
+                                                      "unit": null,
+                                                      "database": null,
+                                                      "child": {
+                                                        "id": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                        "type": "process",
+                                                        "title": "Process: ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                        "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_electrolytic_capacitors_assembly_including_sleeving_zhang.md",
+                                                        "children": [
+                                                          {
+                                                            "rel": "produces",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_capacitors_before_aging",
+                                                            "quantity": 980.1,
+                                                            "unit": "pcs",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_capacitors_before_aging",
+                                                              "type": "product",
+                                                              "title": "Product: pd_capacitors_before_aging",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_capacitors_before_aging.md",
+                                                              "children": [],
+                                                              "cycle": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "produces",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_capacitors_waste",
+                                                            "quantity": 19.9,
+                                                            "unit": "pcs",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_capacitors_waste",
+                                                              "type": "product",
+                                                              "title": "Product: pd_capacitors_waste",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_capacitors_waste.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes_product",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_elements_before_assembly",
+                                                            "quantity": 1000.0,
+                                                            "unit": "pcs",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_elements_before_assembly",
+                                                              "type": "product",
+                                                              "title": "Product: pd_elements_before_assembly",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_elements_before_assembly.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes_product",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_sealing_cover",
+                                                            "quantity": 2.37,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_sealing_cover",
+                                                              "type": "product",
+                                                              "title": "pd_sealing_cover",
+                                                              "path": null,
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes_product",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_can",
+                                                            "quantity": 9.46,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_can",
+                                                              "type": "product",
+                                                              "title": "pd_can",
+                                                              "path": null,
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes_product",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_rivet",
+                                                            "quantity": 0.06,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_rivet",
+                                                              "type": "product",
+                                                              "title": "pd_rivet",
+                                                              "path": null,
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes_product",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_terminal",
+                                                            "quantity": 0.15,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_terminal",
+                                                              "type": "product",
+                                                              "title": "pd_terminal",
+                                                              "path": null,
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes_product",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_sleeve",
+                                                            "quantity": 0.961,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_sleeve",
+                                                              "type": "product",
+                                                              "title": "pd_sleeve",
+                                                              "path": null,
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes_product",
+                                                            "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+                                                            "target": "pd_electricity",
+                                                            "quantity": 1.389,
+                                                            "unit": "kWh",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_electricity",
+                                                              "type": "product",
+                                                              "title": "Product: pd_electricity",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_electricity.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          }
+                                                        ]
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "rel": "consumes_product",
+                                                "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+                                                "target": "pd_electricity",
+                                                "quantity": 71.036,
+                                                "unit": "kWh",
+                                                "database": "Not specified",
+                                                "child": {
+                                                  "id": "pd_electricity",
+                                                  "type": "product",
+                                                  "title": "Product: pd_electricity",
+                                                  "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_electricity.md",
+                                                  "children": [
+                                                    {
+                                                      "rel": "produced_by",
+                                                      "source": "pd_electricity",
+                                                      "target": "ps_slitting_of_cathode_foil_zhang",
+                                                      "quantity": null,
+                                                      "unit": null,
+                                                      "database": null,
+                                                      "child": {
+                                                        "id": "ps_slitting_of_cathode_foil_zhang",
+                                                        "type": "process",
+                                                        "title": "Process: ps_slitting_of_cathode_foil_zhang",
+                                                        "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_slitting_of_cathode_foil_zhang.md",
+                                                        "children": [
+                                                          {
+                                                            "rel": "produces",
+                                                            "source": "ps_slitting_of_cathode_foil_zhang",
+                                                            "target": "pd_al_coil_of_0.05mm_cathode_etcthed_foil",
+                                                            "quantity": 373.885,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_al_coil_of_0.05mm_cathode_etcthed_foil",
+                                                              "type": "product",
+                                                              "title": "Product: pd_al_coil_of_0.05mm_cathode_etcthed_foil",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_al_coil_of_0.05mm_cathode_etcthed_foil.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "produces",
+                                                            "source": "ps_slitting_of_cathode_foil_zhang",
+                                                            "target": "pd_electricity",
+                                                            "quantity": 1.812,
+                                                            "unit": "kWh",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_electricity",
+                                                              "type": "product",
+                                                              "title": "Product: pd_electricity",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_electricity.md",
+                                                              "children": [],
+                                                              "cycle": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes",
+                                                            "source": "ps_slitting_of_cathode_foil_zhang",
+                                                            "target": "pd_cathode_etched_foil",
+                                                            "quantity": 361.173,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_cathode_etched_foil",
+                                                              "type": "product",
+                                                              "title": "Product: pd_cathode_etched_foil",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_cathode_etched_foil.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes",
+                                                            "source": "ps_slitting_of_cathode_foil_zhang",
+                                                            "target": "pd_scraps_of_cathode_etched_foil",
+                                                            "quantity": 12.712,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_scraps_of_cathode_etched_foil",
+                                                              "type": "product",
+                                                              "title": "Product: pd_scraps_of_cathode_etched_foil",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_scraps_of_cathode_etched_foil.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          }
+                                                        ]
+                                                      }
+                                                    },
+                                                    {
+                                                      "rel": "produced_by",
+                                                      "source": "pd_electricity",
+                                                      "target": "ps_slitting_of_separator_paper_zhang",
+                                                      "quantity": null,
+                                                      "unit": null,
+                                                      "database": null,
+                                                      "child": {
+                                                        "id": "ps_slitting_of_separator_paper_zhang",
+                                                        "type": "process",
+                                                        "title": "Process: ps_slitting_of_separator_paper_zhang",
+                                                        "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_slitting_of_separator_paper_zhang.md",
+                                                        "children": [
+                                                          {
+                                                            "rel": "produces",
+                                                            "source": "ps_slitting_of_separator_paper_zhang",
+                                                            "target": "pd_separator_paper_coil",
+                                                            "quantity": 115.488,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_separator_paper_coil",
+                                                              "type": "product",
+                                                              "title": "Product: pd_separator_paper_coil",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_separator_paper_coil.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "produces",
+                                                            "source": "ps_slitting_of_separator_paper_zhang",
+                                                            "target": "pd_electricity",
+                                                            "quantity": 1.83,
+                                                            "unit": "kWh",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_electricity",
+                                                              "type": "product",
+                                                              "title": "Product: pd_electricity",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_electricity.md",
+                                                              "children": [],
+                                                              "cycle": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes",
+                                                            "source": "ps_slitting_of_separator_paper_zhang",
+                                                            "target": "pd_separator_paper",
+                                                            "quantity": 110.868,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_separator_paper",
+                                                              "type": "product",
+                                                              "title": "Product: pd_separator_paper",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_separator_paper.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "rel": "consumes",
+                                                            "source": "ps_slitting_of_separator_paper_zhang",
+                                                            "target": "pd_scraps_of_separator_paper",
+                                                            "quantity": 4.62,
+                                                            "unit": "kg",
+                                                            "database": "Not specified",
+                                                            "child": {
+                                                              "id": "pd_scraps_of_separator_paper",
+                                                              "type": "product",
+                                                              "title": "Product: pd_scraps_of_separator_paper",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_scraps_of_separator_paper.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          }
+                                                        ]
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_gpu_loubet",
+                                    "target": "pd_smd",
+                                    "quantity": 22.2,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_smd",
+                                      "type": "product",
+                                      "title": "Product: pd_smd",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_smd.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_smd",
+                                          "target": "ps_ecoinvent__market_for_capacitor_for_surface_mounting___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_capacitor_for_surface_mounting___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_capacitor_for_surface_mounting___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_gpu_loubet",
+                                    "target": "pd_inductors",
+                                    "quantity": 3.8,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_inductors",
+                                      "type": "product",
+                                      "title": "Product: pd_inductors",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_inductors.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_inductors",
+                                          "target": "ps_ecoinvent__market_for_inductor_low_value_multilayer_chip___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_inductor_low_value_multilayer_chip___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_inductor_low_value_multilayer_chip___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_gpu_loubet",
+                                    "target": "pd_ics",
+                                    "quantity": 10.0,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_ics",
+                                      "type": "product",
+                                      "title": "Product: pd_ics",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_ics.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_ics",
+                                          "target": "ps_ecoinvent__market_for_integrated_circuit_logic_type___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_integrated_circuit_logic_type___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_integrated_circuit_logic_type___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_gpu_loubet",
+                                    "target": "pd_memory_ics",
+                                    "quantity": 8.0,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_memory_ics",
+                                      "type": "product",
+                                      "title": "Product: pd_memory_ics",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_memory_ics.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_memory_ics",
+                                          "target": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_gpu_loubet",
+                                    "target": "pd_die",
+                                    "quantity": 81.0,
+                                    "unit": "mm2",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_die",
+                                      "type": "product",
+                                      "title": "Product: pd_die",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_die.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_die",
+                                          "target": "ps_ecoinvent__market_for_wafer_fabricated_for_integrated_circuit___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_wafer_fabricated_for_integrated_circuit___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_wafer_fabricated_for_integrated_circuit___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_gpu_loubet",
+                                    "target": "pd_pcb",
+                                    "quantity": 10336.0,
+                                    "unit": "mm2",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_pcb",
+                                      "type": "product",
+                                      "title": "Product: pd_pcb",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_pcb.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_pcb",
+                                          "target": "ps_ecoinvent__market_for_printed_wiring_board_for_surface_mounting_pb_free_surface___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_printed_wiring_board_for_surface_mounting_pb_free_surface___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_printed_wiring_board_for_surface_mounting_pb_free_surface___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        },
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_pcb",
+                                          "target": "ps_ecoinvent__market_for_mounting_surface_mount_technology_pb_free_solder___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_mounting_surface_mount_technology_pb_free_solder___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_mounting_surface_mount_technology_pb_free_solder___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_gpu_loubet",
+                                    "target": "pd_connectors",
+                                    "quantity": 20.0,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_connectors",
+                                      "type": "product",
+                                      "title": "Product: pd_connectors",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_connectors.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_connectors",
+                                          "target": "ps_ecoinvent__market_for_electric_connector_peripheral_type_buss___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_electric_connector_peripheral_type_buss___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_electric_connector_peripheral_type_buss___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_gpu_loubet",
+                                    "target": "pd_integrated_circuits",
+                                    "quantity": 8.0,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_integrated_circuits",
+                                      "type": "product",
+                                      "title": "Product: pd_integrated_circuits",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_integrated_circuits.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_integrated_circuits",
+                                          "target": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "rel": "produced_by",
+                              "source": "pd_gpu",
+                              "target": "ps_nvidia_ai_gpu_chip_parameter_appa",
+                              "quantity": null,
+                              "unit": null,
+                              "database": null,
+                              "child": {
+                                "id": "ps_nvidia_ai_gpu_chip_parameter_appa",
+                                "type": "process",
+                                "title": "Process: ps_nvidia_ai_gpu_chip_parameter_appa",
+                                "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_nvidia_ai_gpu_chip_parameter_appa.md",
+                                "children": [
+                                  {
+                                    "rel": "produces",
+                                    "source": "ps_nvidia_ai_gpu_chip_parameter_appa",
+                                    "target": "pd_gpu",
+                                    "quantity": null,
+                                    "unit": null,
+                                    "database": null,
+                                    "child": {
+                                      "id": "pd_gpu",
+                                      "type": "product",
+                                      "title": "Product: pd_gpu",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_gpu.md",
+                                      "children": [],
+                                      "cycle": true
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_process",
+                                    "source": "ps_nvidia_ai_gpu_chip_parameter_appa",
+                                    "target": "ps_ai_use_phase",
+                                    "quantity": null,
+                                    "unit": null,
+                                    "database": null,
+                                    "child": {
+                                      "id": "ps_ai_use_phase",
+                                      "type": "process",
+                                      "title": "Process: ps_ai_use_phase",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_ai_use_phase.md",
+                                      "children": [
+                                        {
+                                          "rel": "consumes_process",
+                                          "source": "ps_ai_use_phase",
+                                          "target": "ps_electricity_no_ei",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": "Not specified",
+                                          "child": {
+                                            "id": "ps_electricity_no_ei",
+                                            "type": "process",
+                                            "title": "ps_electricity_no_ei",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_process",
+                                    "source": "ps_nvidia_ai_gpu_chip_parameter_appa",
+                                    "target": "ps_nvidia_gpu_chip_manufacturing",
+                                    "quantity": null,
+                                    "unit": null,
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "ps_nvidia_gpu_chip_manufacturing",
+                                      "type": "process",
+                                      "title": "Process: ps_nvidia_gpu_chip_manufacturing",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_nvidia_gpu_chip_manufacturing.md",
+                                      "children": [
+                                        {
+                                          "rel": "consumes_process",
+                                          "source": "ps_nvidia_gpu_chip_manufacturing",
+                                          "target": "ps_nvidia_gpu_die_manufacturing",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": "Not specified",
+                                          "child": {
+                                            "id": "ps_nvidia_gpu_die_manufacturing",
+                                            "type": "process",
+                                            "title": "Process: ps_nvidia_gpu_die_manufacturing",
+                                            "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_nvidia_gpu_die_manufacturing.md",
+                                            "children": [
+                                              {
+                                                "rel": "consumes_process",
+                                                "source": "ps_nvidia_gpu_die_manufacturing",
+                                                "target": "ps_functional_logic_die_manufacturing",
+                                                "quantity": null,
+                                                "unit": null,
+                                                "database": null,
+                                                "child": {
+                                                  "id": "ps_functional_logic_die_manufacturing",
+                                                  "type": "process",
+                                                  "title": "Process: ps_functional_logic_die_manufacturing",
+                                                  "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_functional_logic_die_manufacturing.md",
+                                                  "children": [
+                                                    {
+                                                      "rel": "consumes_process",
+                                                      "source": "ps_functional_logic_die_manufacturing",
+                                                      "target": "ps_logic_die_manufacturing",
+                                                      "quantity": null,
+                                                      "unit": null,
+                                                      "database": null,
+                                                      "child": {
+                                                        "id": "ps_logic_die_manufacturing",
+                                                        "type": "process",
+                                                        "title": "Process: ps_logic_die_manufacturing",
+                                                        "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_logic_die_manufacturing.md",
+                                                        "children": [
+                                                          {
+                                                            "rel": "consumes_process",
+                                                            "source": "ps_logic_die_manufacturing",
+                                                            "target": "ps_logic_wafer_manufacturing",
+                                                            "quantity": null,
+                                                            "unit": null,
+                                                            "database": null,
+                                                            "child": {
+                                                              "id": "ps_logic_wafer_manufacturing",
+                                                              "type": "process",
+                                                              "title": "Process: ps_logic_wafer_manufacturing",
+                                                              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_logic_wafer_manufacturing.md",
+                                                              "children": [],
+                                                              "truncated": true
+                                                            }
+                                                          }
+                                                        ]
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        {
+                                          "rel": "consumes_process",
+                                          "source": "ps_nvidia_gpu_chip_manufacturing",
+                                          "target": "ps_bga_package_manufacturing",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_bga_package_manufacturing",
+                                            "type": "process",
+                                            "title": "Process: ps_bga_package_manufacturing",
+                                            "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_bga_package_manufacturing.md",
+                                            "children": [
+                                              {
+                                                "rel": "consumes_process",
+                                                "source": "ps_bga_package_manufacturing",
+                                                "target": "ps_gold_extraction",
+                                                "quantity": null,
+                                                "unit": null,
+                                                "database": "Not specified",
+                                                "child": {
+                                                  "id": "ps_gold_extraction",
+                                                  "type": "process",
+                                                  "title": "ps_gold_extraction",
+                                                  "path": null,
+                                                  "children": []
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_components",
+                        "target": "pd_ram",
+                        "quantity": 1.0,
+                        "unit": "unit",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_ram",
+                          "type": "product",
+                          "title": "Product: pd_ram",
+                          "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_ram.md",
+                          "children": [
+                            {
+                              "rel": "produced_by",
+                              "source": "pd_ram",
+                              "target": "ps_ram",
+                              "quantity": null,
+                              "unit": null,
+                              "database": null,
+                              "child": {
+                                "id": "ps_ram",
+                                "type": "process",
+                                "title": "Process: ps_ram",
+                                "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_ram.md",
+                                "children": [
+                                  {
+                                    "rel": "produces",
+                                    "source": "ps_ram",
+                                    "target": "pd_ram",
+                                    "quantity": null,
+                                    "unit": null,
+                                    "database": null,
+                                    "child": {
+                                      "id": "pd_ram",
+                                      "type": "product",
+                                      "title": "Product: pd_ram",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_ram.md",
+                                      "children": [],
+                                      "cycle": true
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_ram",
+                                    "target": "pd_integrated_circuits",
+                                    "quantity": 8.0,
+                                    "unit": "g",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_integrated_circuits",
+                                      "type": "product",
+                                      "title": "Product: pd_integrated_circuits",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_integrated_circuits.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_integrated_circuits",
+                                          "target": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "rel": "consumes_product",
+                                    "source": "ps_ram",
+                                    "target": "pd_printed_circuit_board",
+                                    "quantity": 4000.5,
+                                    "unit": "mm2",
+                                    "database": "Not specified",
+                                    "child": {
+                                      "id": "pd_printed_circuit_board",
+                                      "type": "product",
+                                      "title": "Product: pd_printed_circuit_board",
+                                      "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_printed_circuit_board.md",
+                                      "children": [
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_printed_circuit_board",
+                                          "target": "ps_ecoinvent__market_for_printed_wiring_board__for_surface_mounting__pb_free_surface___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_printed_wiring_board__for_surface_mounting__pb_free_surface___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_printed_wiring_board__for_surface_mounting__pb_free_surface___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        },
+                                        {
+                                          "rel": "produced_by",
+                                          "source": "pd_printed_circuit_board",
+                                          "target": "ps_ecoinvent__market_for_mounting__surface_mount_technology__pb_free_solder___glo",
+                                          "quantity": null,
+                                          "unit": null,
+                                          "database": null,
+                                          "child": {
+                                            "id": "ps_ecoinvent__market_for_mounting__surface_mount_technology__pb_free_solder___glo",
+                                            "type": "process",
+                                            "title": "ps_ecoinvent__market_for_mounting__surface_mount_technology__pb_free_solder___glo",
+                                            "path": null,
+                                            "children": []
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_components",
+                        "target": "pd_hdd",
+                        "quantity": 1.0,
+                        "unit": "unit",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_hdd",
+                          "type": "product",
+                          "title": "pd_hdd",
+                          "path": null,
+                          "children": []
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_components",
+                        "target": "pd_disk_drive",
+                        "quantity": 1.0,
+                        "unit": "unit",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_disk_drive",
+                          "type": "product",
+                          "title": "pd_disk_drive",
+                          "path": null,
+                          "children": []
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_components",
+                        "target": "pd_power_supply_unit",
+                        "quantity": 1.0,
+                        "unit": "unit",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_power_supply_unit",
+                          "type": "product",
+                          "title": "Product: pd_power_supply_unit",
+                          "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_power_supply_unit.md",
+                          "children": [
+                            {
+                              "rel": "produced_by",
+                              "source": "pd_power_supply_unit",
+                              "target": "ps_ecoinvent__market_for_power_supply_unit__for_desktop_computer___glo",
+                              "quantity": null,
+                              "unit": null,
+                              "database": null,
+                              "child": {
+                                "id": "ps_ecoinvent__market_for_power_supply_unit__for_desktop_computer___glo",
+                                "type": "process",
+                                "title": "ps_ecoinvent__market_for_power_supply_unit__for_desktop_computer___glo",
+                                "path": null,
+                                "children": []
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "rel": "consumes_product",
+            "source": "ps_dell_3620_computer_loubet",
+            "target": "pd_dell_3620_chassis",
+            "quantity": null,
+            "unit": null,
+            "database": "Not specified",
+            "child": {
+              "id": "pd_dell_3620_chassis",
+              "type": "product",
+              "title": "Product: pd_dell_3620_chassis",
+              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_dell_3620_chassis.md",
+              "children": [
+                {
+                  "rel": "produced_by",
+                  "source": "pd_dell_3620_chassis",
+                  "target": "ps_dell_3620_chassis",
+                  "quantity": null,
+                  "unit": null,
+                  "database": null,
+                  "child": {
+                    "id": "ps_dell_3620_chassis",
+                    "type": "process",
+                    "title": "Process: ps_dell_3620_chassis",
+                    "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_dell_3620_chassis.md",
+                    "children": [
+                      {
+                        "rel": "produces",
+                        "source": "ps_dell_3620_chassis",
+                        "target": "pd_dell_3620_chassis",
+                        "quantity": null,
+                        "unit": null,
+                        "database": null,
+                        "child": {
+                          "id": "pd_dell_3620_chassis",
+                          "type": "product",
+                          "title": "Product: pd_dell_3620_chassis",
+                          "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_dell_3620_chassis.md",
+                          "children": [],
+                          "cycle": true
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_chassis",
+                        "target": "pd_steel_low-alloyed_hot_rolled",
+                        "quantity": 5.0,
+                        "unit": "kg",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_steel_low-alloyed_hot_rolled",
+                          "type": "product",
+                          "title": "pd_steel_low-alloyed_hot_rolled",
+                          "path": null,
+                          "children": []
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_chassis",
+                        "target": "pd_sheet_rolling_steel",
+                        "quantity": 5.0,
+                        "unit": "kg",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_sheet_rolling_steel",
+                          "type": "product",
+                          "title": "pd_sheet_rolling_steel",
+                          "path": null,
+                          "children": []
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_chassis",
+                        "target": "pd_powder_coat_steel",
+                        "quantity": 0.53,
+                        "unit": "m2",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_powder_coat_steel",
+                          "type": "product",
+                          "title": "pd_powder_coat_steel",
+                          "path": null,
+                          "children": []
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_chassis",
+                        "target": "pd_acrylonitrile-butadiene-styrene_copolymer",
+                        "quantity": 0.15,
+                        "unit": "kg",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_acrylonitrile-butadiene-styrene_copolymer",
+                          "type": "product",
+                          "title": "pd_acrylonitrile-butadiene-styrene_copolymer",
+                          "path": null,
+                          "children": []
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_chassis",
+                        "target": "pd_stretch_blow_moulding",
+                        "quantity": 0.15,
+                        "unit": "kg",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_stretch_blow_moulding",
+                          "type": "product",
+                          "title": "pd_stretch_blow_moulding",
+                          "path": null,
+                          "children": []
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_chassis",
+                        "target": "pd_cable_ribbon_cable_20-pin_with_plugs",
+                        "quantity": 0.05,
+                        "unit": "kg",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_cable_ribbon_cable_20-pin_with_plugs",
+                          "type": "product",
+                          "title": "pd_cable_ribbon_cable_20-pin_with_plugs",
+                          "path": null,
+                          "children": []
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_chassis",
+                        "target": "pd_cable_connector_for_computer_without_plugs",
+                        "quantity": 1.8,
+                        "unit": "m",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_cable_connector_for_computer_without_plugs",
+                          "type": "product",
+                          "title": "pd_cable_connector_for_computer_without_plugs",
+                          "path": null,
+                          "children": []
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_chassis",
+                        "target": "pd_plug_inlet_and_outlet_for_computer_cable",
+                        "quantity": 1.0,
+                        "unit": "unit",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_plug_inlet_and_outlet_for_computer_cable",
+                          "type": "product",
+                          "title": "Product: pd_plug_inlet_and_outlet_for_computer_cable",
+                          "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_plug_inlet_and_outlet_for_computer_cable.md",
+                          "children": [
+                            {
+                              "rel": "produced_by",
+                              "source": "pd_plug_inlet_and_outlet_for_computer_cable",
+                              "target": "ps_ecoinvent__market_for_plug_inlet_and_outlet_for_computer_cable___apos_u___glo",
+                              "quantity": null,
+                              "unit": null,
+                              "database": null,
+                              "child": {
+                                "id": "ps_ecoinvent__market_for_plug_inlet_and_outlet_for_computer_cable___apos_u___glo",
+                                "type": "process",
+                                "title": "ps_ecoinvent__market_for_plug_inlet_and_outlet_for_computer_cable___apos_u___glo",
+                                "path": null,
+                                "children": []
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_chassis",
+                        "target": "pd_cable_network_cable_category_5_without_plugs",
+                        "quantity": 3.0,
+                        "unit": "m",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_cable_network_cable_category_5_without_plugs",
+                          "type": "product",
+                          "title": "pd_cable_network_cable_category_5_without_plugs",
+                          "path": null,
+                          "children": []
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_chassis",
+                        "target": "pd_plug_inlet_and_outlet_for_network_cable",
+                        "quantity": 1.0,
+                        "unit": "unit",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_plug_inlet_and_outlet_for_network_cable",
+                          "type": "product",
+                          "title": "Product: pd_plug_inlet_and_outlet_for_network_cable",
+                          "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_plug_inlet_and_outlet_for_network_cable.md",
+                          "children": [
+                            {
+                              "rel": "produced_by",
+                              "source": "pd_plug_inlet_and_outlet_for_network_cable",
+                              "target": "ps_ecoinvent__market_for_plug_inlet_and_outlet_for_network_cable___apos_u___glo",
+                              "quantity": null,
+                              "unit": null,
+                              "database": null,
+                              "child": {
+                                "id": "ps_ecoinvent__market_for_plug_inlet_and_outlet_for_network_cable___apos_u___glo",
+                                "type": "process",
+                                "title": "ps_ecoinvent__market_for_plug_inlet_and_outlet_for_network_cable___apos_u___glo",
+                                "path": null,
+                                "children": []
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_chassis",
+                        "target": "pd_desktop_120mm_air-cooling_system",
+                        "quantity": 1.0,
+                        "unit": "unit",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_desktop_120mm_air-cooling_system",
+                          "type": "product",
+                          "title": "pd_desktop_120mm_air-cooling_system",
+                          "path": null,
+                          "children": []
+                        }
+                      },
+                      {
+                        "rel": "consumes_product",
+                        "source": "ps_dell_3620_chassis",
+                        "target": "pd_120mm_diameter_fan",
+                        "quantity": 1.0,
+                        "unit": "unit",
+                        "database": "Not specified",
+                        "child": {
+                          "id": "pd_120mm_diameter_fan",
+                          "type": "product",
+                          "title": "pd_120mm_diameter_fan",
+                          "path": null,
+                          "children": []
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "rel": "consumes_process",
+            "source": "ps_dell_3620_computer_loubet",
+            "target": "ps_assembly_of_computer",
+            "quantity": null,
+            "unit": null,
+            "database": "Not specified",
+            "child": {
+              "id": "ps_assembly_of_computer",
+              "type": "process",
+              "title": "Process: ps_assembly_of_computer",
+              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_assembly_of_computer.md",
+              "children": [
+                {
+                  "rel": "consumes_process",
+                  "source": "ps_assembly_of_computer",
+                  "target": "ps_electricity",
+                  "quantity": 2.77,
+                  "unit": "kWh",
+                  "database": "Not specified",
+                  "child": {
+                    "id": "ps_electricity",
+                    "type": "process",
+                    "title": "Process: ps_electricity",
+                    "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_electricity.md",
+                    "children": []
+                  }
+                },
+                {
+                  "rel": "consumes_process",
+                  "source": "ps_assembly_of_computer",
+                  "target": "ps_production_of_tap_water",
+                  "quantity": 1.6,
+                  "unit": "m3",
+                  "database": "Not specified",
+                  "child": {
+                    "id": "ps_production_of_tap_water",
+                    "type": "process",
+                    "title": "Process: ps_production_of_tap_water",
+                    "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_production_of_tap_water.md",
+                    "children": []
+                  }
+                },
+                {
+                  "rel": "consumes_process",
+                  "source": "ps_assembly_of_computer",
+                  "target": "ps_treatment_of_waste_water",
+                  "quantity": 1.6,
+                  "unit": "m3",
+                  "database": "Not specified",
+                  "child": {
+                    "id": "ps_treatment_of_waste_water",
+                    "type": "process",
+                    "title": "ps_treatment_of_waste_water",
+                    "path": null,
+                    "children": []
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "rel": "consumes_process",
+            "source": "ps_dell_3620_computer_loubet",
+            "target": "ps_packaging_of_computer",
+            "quantity": null,
+            "unit": null,
+            "database": "Not specified",
+            "child": {
+              "id": "ps_packaging_of_computer",
+              "type": "process",
+              "title": "Process: ps_packaging_of_computer",
+              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_packaging_of_computer.md",
+              "children": [
+                {
+                  "rel": "consumes_product",
+                  "source": "ps_packaging_of_computer",
+                  "target": "pd_corrugated_board_box",
+                  "quantity": 2.2,
+                  "unit": "kg",
+                  "database": "Not specified",
+                  "child": {
+                    "id": "pd_corrugated_board_box",
+                    "type": "product",
+                    "title": "pd_corrugated_board_box",
+                    "path": null,
+                    "children": []
+                  }
+                },
+                {
+                  "rel": "consumes_product",
+                  "source": "ps_packaging_of_computer",
+                  "target": "pd_polypropylene",
+                  "quantity": 0.16,
+                  "unit": "kg",
+                  "database": "Not specified",
+                  "child": {
+                    "id": "pd_polypropylene",
+                    "type": "product",
+                    "title": "pd_polypropylene",
+                    "path": null,
+                    "children": []
+                  }
+                },
+                {
+                  "rel": "consumes_product",
+                  "source": "ps_packaging_of_computer",
+                  "target": "pd_polymer_foaming",
+                  "quantity": 0.16,
+                  "unit": "kg",
+                  "database": "Not specified",
+                  "child": {
+                    "id": "pd_polymer_foaming",
+                    "type": "product",
+                    "title": "pd_polymer_foaming",
+                    "path": null,
+                    "children": []
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "rel": "consumes_process",
+            "source": "ps_dell_3620_computer_loubet",
+            "target": "ps_transport_for_computer_production",
+            "quantity": null,
+            "unit": null,
+            "database": "Not specified",
+            "child": {
+              "id": "ps_transport_for_computer_production",
+              "type": "process",
+              "title": "ps_transport_for_computer_production",
+              "path": null,
+              "children": []
+            }
+          },
+          {
+            "rel": "consumes_process",
+            "source": "ps_dell_3620_computer_loubet",
+            "target": "ps_use_of_computer",
+            "quantity": null,
+            "unit": null,
+            "database": "Not specified",
+            "child": {
+              "id": "ps_use_of_computer",
+              "type": "process",
+              "title": "Process: ps_use_of_computer",
+              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_use_of_computer.md",
+              "children": [
+                {
+                  "rel": "consumes_process",
+                  "source": "ps_use_of_computer",
+                  "target": "ps_electricity_low_voltage",
+                  "quantity": 505.43,
+                  "unit": "kWh",
+                  "database": "Not specified",
+                  "child": {
+                    "id": "ps_electricity_low_voltage",
+                    "type": "process",
+                    "title": "Process: ps_electricity_low_voltage",
+                    "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_electricity_low_voltage.md",
+                    "children": []
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "rel": "consumes_process",
+            "source": "ps_dell_3620_computer_loubet",
+            "target": "ps_end-of-life_of_computer",
+            "quantity": null,
+            "unit": null,
+            "database": "Not specified",
+            "child": {
+              "id": "ps_end-of-life_of_computer",
+              "type": "process",
+              "title": "ps_end-of-life_of_computer",
+              "path": null,
+              "children": []
+            }
+          },
+          {
+            "rel": "references",
+            "source": "ps_dell_3620_computer_loubet",
+            "target": "pd_dell_3620_computer",
+            "quantity": null,
+            "unit": null,
+            "database": null,
+            "child": {
+              "id": "pd_dell_3620_computer",
+              "type": "product",
+              "title": "Product: pd_dell_3620_computer",
+              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\product\\pd_dell_3620_computer.md",
+              "children": [],
+              "cycle": true
+            }
+          },
+          {
+            "rel": "references",
+            "source": "ps_dell_3620_computer_loubet",
+            "target": "ps_dell_3620_computer_loubet",
+            "quantity": null,
+            "unit": null,
+            "database": null,
+            "child": {
+              "id": "ps_dell_3620_computer_loubet",
+              "type": "process",
+              "title": "Process: ps_dell_3620_computer_loubet",
+              "path": "C:\\projects_git\\FY25\\LCA\\Wiki-on-processes-and-products-for-LCA.wiki\\process\\ps_dell_3620_computer_loubet.md",
+              "children": [],
+              "cycle": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "rel": "produced_by",
+      "source": "pd_dell_3620_computer",
+      "target": "ps_original_process_for_product_as_root_node_",
+      "quantity": null,
+      "unit": null,
+      "database": null,
+      "child": {
+        "id": "ps_original_process_for_product_as_root_node_",
+        "type": "process",
+        "title": "ps_original_process_for_product_as_root_node_",
+        "path": null,
+        "children": []
+      }
+    },
+    {
+      "rel": "produced_by",
+      "source": "pd_dell_3620_computer",
+      "target": "ps_original_lci_scope__inventory_of_one_computer_for_one_year_",
+      "quantity": null,
+      "unit": null,
+      "database": null,
+      "child": {
+        "id": "ps_original_lci_scope__inventory_of_one_computer_for_one_year_",
+        "type": "process",
+        "title": "ps_original_lci_scope__inventory_of_one_computer_for_one_year_",
+        "path": null,
+        "children": []
+      }
+    },
+    {
+      "rel": "produced_by",
+      "source": "pd_dell_3620_computer",
+      "target": "rn_pd_dell_3620_computer_ps_dell_3620_computer_loubet",
+      "quantity": null,
+      "unit": null,
+      "database": null,
+      "child": {
+        "id": "rn_pd_dell_3620_computer_ps_dell_3620_computer_loubet",
+        "type": "unknown",
+        "title": "rn_pd_dell_3620_computer_ps_dell_3620_computer_loubet",
+        "path": null,
+        "children": []
+      }
+    }
+  ]
+}

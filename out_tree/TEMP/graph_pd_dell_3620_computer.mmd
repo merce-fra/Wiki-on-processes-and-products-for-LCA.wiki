@@ -1,0 +1,429 @@
+%%{init: {'flowchart': {'htmlLabels': false}} }%%
+graph TD
+  classDef product fill:#e8f5e9,stroke:#2e7d32,color:#1b5e20,stroke-width:1px;
+  classDef process fill:#e3f2fd,stroke:#1565c0,color:#0d47a1,stroke-width:1px;
+  classDef unknown fill:#fff3e0,stroke:#ef6c00,color:#e65100,stroke-width:1px;
+  classDef multi_producer_product fill:#ffebee,stroke:#c62828,color:#b71c1c,stroke-width:2px;
+  pd_dell_3620_computer["pd_dell_3620_computer
+(product)"]
+  ps_dell_3620_computer_loubet["ps_dell_3620_computer_loubet
+(process)"]
+  pd_dell_3620_computer -->|produced_by| ps_dell_3620_computer_loubet
+  ps_dell_3620_computer_loubet -->|produces| pd_dell_3620_computer
+  pd_dell_3620_components["pd_dell_3620_components
+(product)"]
+  ps_dell_3620_computer_loubet -->|consumes_product| pd_dell_3620_components
+  ps_dell_3620_components["ps_dell_3620_components
+(process)"]
+  pd_dell_3620_components -->|produced_by| ps_dell_3620_components
+  ps_dell_3620_components -->|produces| pd_dell_3620_components
+  pd_dell_3620_motherboard["pd_dell_3620_motherboard
+(product)"]
+  ps_dell_3620_components -->|consumes_product\n1.0 unit| pd_dell_3620_motherboard
+  ps_dell_3620_motherboard_loubet["ps_dell_3620_motherboard_lo...
+(process)"]
+  pd_dell_3620_motherboard -->|produced_by| ps_dell_3620_motherboard_loubet
+  ps_dell_3620_motherboard_loubet -->|produces| pd_dell_3620_motherboard
+  pd_processor["pd_processor
+(product)"]
+  ps_dell_3620_motherboard_loubet -->|consumes_product\n6.8 g| pd_processor
+  ps_ecoinvent__market_for_integrated_circuit__logic_type___integrated_circuit__logic_type___glo["ps_ecoinvent__market_for_in...
+(process)"]
+  pd_processor -->|produced_by| ps_ecoinvent__market_for_integrated_circuit__logic_type___integrated_circuit__logic_type___glo
+  pd_wafer["pd_wafer
+(product)"]
+  ps_dell_3620_motherboard_loubet -->|consumes_product\n64.0 mm2| pd_wafer
+  ps_ecoinvent__market_for_wafer__fabricated__for_integrated_circuit___glo["ps_ecoinvent__market_for_wa...
+(process)"]
+  pd_wafer -->|produced_by| ps_ecoinvent__market_for_wafer__fabricated__for_integrated_circuit___glo
+  pd_electrolytic_capacitors["pd_electrolytic_capacitors
+(product)"]
+  ps_dell_3620_motherboard_loubet -->|consumes_product\n54.2 g| pd_electrolytic_capacitors
+  ps_ecoinvent__market_for_capacitor_electrolyte_type__2cm_height___glo["ps_ecoinvent__market_for_ca...
+(process)"]
+  pd_electrolytic_capacitors -->|produced_by| ps_ecoinvent__market_for_capacitor_electrolyte_type__2cm_height___glo
+  ps_electrolytic_capacitors_aging_and_inspection_zhang["ps_electrolytic_capacitors_...
+(process)"]
+  pd_electrolytic_capacitors -->|produced_by| ps_electrolytic_capacitors_aging_and_inspection_zhang
+  ps_electrolytic_capacitors_aging_and_inspection_zhang -->|produces\n1728.0 pcs| pd_electrolytic_capacitors
+  pd_electrolytic_capacitors_waste["pd_electrolytic_capacitors_...
+(product)"]
+  ps_electrolytic_capacitors_aging_and_inspection_zhang -->|produces\n72.0 pcs| pd_electrolytic_capacitors_waste
+  pd_electrolytic_capacitors_waste -->|produced_by| ps_electrolytic_capacitors_aging_and_inspection_zhang
+  pd_capacitors_before_aging["pd_capacitors_before_aging
+(product)"]
+  ps_electrolytic_capacitors_aging_and_inspection_zhang -->|consumes_product\n1800.0 pcs| pd_capacitors_before_aging
+  ps_electrolytic_capacitors_assembly_including_sleeving_zhang["ps_electrolytic_capacitors_...
+(process)"]
+  pd_capacitors_before_aging -->|produced_by| ps_electrolytic_capacitors_assembly_including_sleeving_zhang
+  ps_electrolytic_capacitors_assembly_including_sleeving_zhang -->|produces\n980.1 pcs| pd_capacitors_before_aging
+  pd_capacitors_waste["pd_capacitors_waste
+(product)"]
+  ps_electrolytic_capacitors_assembly_including_sleeving_zhang -->|produces\n19.9 pcs| pd_capacitors_waste
+  pd_elements_before_assembly["pd_elements_before_assembly
+(product)"]
+  ps_electrolytic_capacitors_assembly_including_sleeving_zhang -->|consumes_product\n1000.0 pcs| pd_elements_before_assembly
+  pd_sealing_cover["pd_sealing_cover
+(product)"]
+  ps_electrolytic_capacitors_assembly_including_sleeving_zhang -->|consumes_product\n2.37 kg| pd_sealing_cover
+  pd_can["pd_can
+(product)"]
+  ps_electrolytic_capacitors_assembly_including_sleeving_zhang -->|consumes_product\n9.46 kg| pd_can
+  pd_rivet["pd_rivet
+(product)"]
+  ps_electrolytic_capacitors_assembly_including_sleeving_zhang -->|consumes_product\n0.06 kg| pd_rivet
+  pd_terminal["pd_terminal
+(product)"]
+  ps_electrolytic_capacitors_assembly_including_sleeving_zhang -->|consumes_product\n0.15 kg| pd_terminal
+  pd_sleeve["pd_sleeve
+(product)"]
+  ps_electrolytic_capacitors_assembly_including_sleeving_zhang -->|consumes_product\n0.961 kg| pd_sleeve
+  pd_electricity["pd_electricity
+(product)"]
+  ps_electrolytic_capacitors_assembly_including_sleeving_zhang -->|consumes_product\n1.389 kWh| pd_electricity
+  ps_electrolytic_capacitors_aging_and_inspection_zhang -->|consumes_product\n71.036 kWh| pd_electricity
+  ps_slitting_of_cathode_foil_zhang["ps_slitting_of_cathode_foil...
+(process)"]
+  pd_electricity -->|produced_by| ps_slitting_of_cathode_foil_zhang
+  pd_al_coil_of_0_05mm_cathode_etcthed_foil["pd_al_coil_of_0.05mm_cathod...
+(product)"]
+  ps_slitting_of_cathode_foil_zhang -->|produces\n373.885 kg| pd_al_coil_of_0_05mm_cathode_etcthed_foil
+  ps_slitting_of_cathode_foil_zhang -->|produces\n1.812 kWh| pd_electricity
+  pd_cathode_etched_foil["pd_cathode_etched_foil
+(product)"]
+  ps_slitting_of_cathode_foil_zhang -->|consumes\n361.173 kg| pd_cathode_etched_foil
+  pd_scraps_of_cathode_etched_foil["pd_scraps_of_cathode_etched...
+(product)"]
+  ps_slitting_of_cathode_foil_zhang -->|consumes\n12.712 kg| pd_scraps_of_cathode_etched_foil
+  ps_slitting_of_separator_paper_zhang["ps_slitting_of_separator_pa...
+(process)"]
+  pd_electricity -->|produced_by| ps_slitting_of_separator_paper_zhang
+  pd_separator_paper_coil["pd_separator_paper_coil
+(product)"]
+  ps_slitting_of_separator_paper_zhang -->|produces\n115.488 kg| pd_separator_paper_coil
+  ps_slitting_of_separator_paper_zhang -->|produces\n1.83 kWh| pd_electricity
+  pd_separator_paper["pd_separator_paper
+(product)"]
+  ps_slitting_of_separator_paper_zhang -->|consumes\n110.868 kg| pd_separator_paper
+  pd_scraps_of_separator_paper["pd_scraps_of_separator_paper
+(product)"]
+  ps_slitting_of_separator_paper_zhang -->|consumes\n4.62 kg| pd_scraps_of_separator_paper
+  pd_smd["pd_smd
+(product)"]
+  ps_dell_3620_motherboard_loubet -->|consumes_product\n91.5 g| pd_smd
+  ps_ecoinvent__market_for_capacitor_for_surface_mounting___glo["ps_ecoinvent__market_for_ca...
+(process)"]
+  pd_smd -->|produced_by| ps_ecoinvent__market_for_capacitor_for_surface_mounting___glo
+  pd_inductors["pd_inductors
+(product)"]
+  ps_dell_3620_motherboard_loubet -->|consumes_product\n17.0 g| pd_inductors
+  ps_ecoinvent__market_for_inductor_low_value_multilayer_chip___glo["ps_ecoinvent__market_for_in...
+(process)"]
+  pd_inductors -->|produced_by| ps_ecoinvent__market_for_inductor_low_value_multilayer_chip___glo
+  pd_integrated_circuits["pd_integrated_circuits
+(product)"]
+  ps_dell_3620_motherboard_loubet -->|consumes_product\n50.0 g| pd_integrated_circuits
+  ps_ecoinvent__market_for_integrated_circuit_memory_type___glo["ps_ecoinvent__market_for_in...
+(process)"]
+  pd_integrated_circuits -->|produced_by| ps_ecoinvent__market_for_integrated_circuit_memory_type___glo
+  pd_printed_circuit_board["pd_printed_circuit_board
+(product)"]
+  ps_dell_3620_motherboard_loubet -->|consumes_product\n67081.0 mm2| pd_printed_circuit_board
+  ps_ecoinvent__market_for_printed_wiring_board__for_surface_mounting__pb_free_surface___glo["ps_ecoinvent__market_for_pr...
+(process)"]
+  pd_printed_circuit_board -->|produced_by| ps_ecoinvent__market_for_printed_wiring_board__for_surface_mounting__pb_free_surface___glo
+  ps_ecoinvent__market_for_mounting__surface_mount_technology__pb_free_solder___glo["ps_ecoinvent__market_for_mo...
+(process)"]
+  pd_printed_circuit_board -->|produced_by| ps_ecoinvent__market_for_mounting__surface_mount_technology__pb_free_solder___glo
+  pd_pcie_ram_slots["pd_pcie_ram_slots
+(product)"]
+  ps_dell_3620_motherboard_loubet -->|consumes_product\n81.2 g| pd_pcie_ram_slots
+  ps_ecoinvent__market_for_electric_connector__peripheral_component_interconnect_buss___glo["ps_ecoinvent__market_for_el...
+(process)"]
+  pd_pcie_ram_slots -->|produced_by| ps_ecoinvent__market_for_electric_connector__peripheral_component_interconnect_buss___glo
+  pd_remaining_connectors["pd_remaining_connectors
+(product)"]
+  ps_dell_3620_motherboard_loubet -->|consumes_product\n182.0 g| pd_remaining_connectors
+  ps_ecoinvent__market_for_electric_connector__peripheral_type_buss___glo["ps_ecoinvent__market_for_el...
+(process)"]
+  pd_remaining_connectors -->|produced_by| ps_ecoinvent__market_for_electric_connector__peripheral_type_buss___glo
+  pd_gpu["pd_gpu
+(product)"]
+  ps_dell_3620_components -->|consumes_product\n1.0 unit| pd_gpu
+  ps_gpu_loubet["ps_gpu_loubet
+(process)"]
+  pd_gpu -->|produced_by| ps_gpu_loubet
+  ps_gpu_loubet -->|produces| pd_gpu
+  ps_gpu_loubet -->|consumes_product\n5.2 g| pd_electrolytic_capacitors
+  ps_gpu_loubet -->|consumes_product\n22.2 g| pd_smd
+  ps_gpu_loubet -->|consumes_product\n3.8 g| pd_inductors
+  pd_ics["pd_ics
+(product)"]
+  ps_gpu_loubet -->|consumes_product\n10.0 g| pd_ics
+  ps_ecoinvent__market_for_integrated_circuit_logic_type___glo["ps_ecoinvent__market_for_in...
+(process)"]
+  pd_ics -->|produced_by| ps_ecoinvent__market_for_integrated_circuit_logic_type___glo
+  pd_memory_ics["pd_memory_ics
+(product)"]
+  ps_gpu_loubet -->|consumes_product\n8.0 g| pd_memory_ics
+  pd_memory_ics -->|produced_by| ps_ecoinvent__market_for_integrated_circuit_memory_type___glo
+  pd_die["pd_die
+(product)"]
+  ps_gpu_loubet -->|consumes_product\n81.0 mm2| pd_die
+  ps_ecoinvent__market_for_wafer_fabricated_for_integrated_circuit___glo["ps_ecoinvent__market_for_wa...
+(process)"]
+  pd_die -->|produced_by| ps_ecoinvent__market_for_wafer_fabricated_for_integrated_circuit___glo
+  pd_pcb["pd_pcb
+(product)"]
+  ps_gpu_loubet -->|consumes_product\n10336.0 mm2| pd_pcb
+  ps_ecoinvent__market_for_printed_wiring_board_for_surface_mounting_pb_free_surface___glo["ps_ecoinvent__market_for_pr...
+(process)"]
+  pd_pcb -->|produced_by| ps_ecoinvent__market_for_printed_wiring_board_for_surface_mounting_pb_free_surface___glo
+  ps_ecoinvent__market_for_mounting_surface_mount_technology_pb_free_solder___glo["ps_ecoinvent__market_for_mo...
+(process)"]
+  pd_pcb -->|produced_by| ps_ecoinvent__market_for_mounting_surface_mount_technology_pb_free_solder___glo
+  pd_connectors["pd_connectors
+(product)"]
+  ps_gpu_loubet -->|consumes_product\n20.0 g| pd_connectors
+  ps_ecoinvent__market_for_electric_connector_peripheral_type_buss___glo["ps_ecoinvent__market_for_el...
+(process)"]
+  pd_connectors -->|produced_by| ps_ecoinvent__market_for_electric_connector_peripheral_type_buss___glo
+  ps_gpu_loubet -->|consumes_product\n8.0 g| pd_integrated_circuits
+  ps_nvidia_ai_gpu_chip_parameter_appa["ps_nvidia_ai_gpu_chip_param...
+(process)"]
+  pd_gpu -->|produced_by| ps_nvidia_ai_gpu_chip_parameter_appa
+  ps_nvidia_ai_gpu_chip_parameter_appa -->|produces| pd_gpu
+  ps_ai_use_phase["ps_ai_use_phase
+(process)"]
+  ps_nvidia_ai_gpu_chip_parameter_appa -->|consumes_process| ps_ai_use_phase
+  ps_electricity_no_ei["ps_electricity_no_ei
+(process)"]
+  ps_ai_use_phase -->|consumes_process| ps_electricity_no_ei
+  ps_nvidia_gpu_chip_manufacturing["ps_nvidia_gpu_chip_manufact...
+(process)"]
+  ps_nvidia_ai_gpu_chip_parameter_appa -->|consumes_process| ps_nvidia_gpu_chip_manufacturing
+  ps_nvidia_gpu_die_manufacturing["ps_nvidia_gpu_die_manufactu...
+(process)"]
+  ps_nvidia_gpu_chip_manufacturing -->|consumes_process| ps_nvidia_gpu_die_manufacturing
+  ps_functional_logic_die_manufacturing["ps_functional_logic_die_man...
+(process)"]
+  ps_nvidia_gpu_die_manufacturing -->|consumes_process| ps_functional_logic_die_manufacturing
+  ps_logic_die_manufacturing["ps_logic_die_manufacturing
+(process)"]
+  ps_functional_logic_die_manufacturing -->|consumes_process| ps_logic_die_manufacturing
+  ps_logic_wafer_manufacturing["ps_logic_wafer_manufacturing
+(process)"]
+  ps_logic_die_manufacturing -->|consumes_process| ps_logic_wafer_manufacturing
+  ps_bga_package_manufacturing["ps_bga_package_manufacturing
+(process)"]
+  ps_nvidia_gpu_chip_manufacturing -->|consumes_process| ps_bga_package_manufacturing
+  ps_gold_extraction["ps_gold_extraction
+(process)"]
+  ps_bga_package_manufacturing -->|consumes_process| ps_gold_extraction
+  pd_ram["pd_ram
+(product)"]
+  ps_dell_3620_components -->|consumes_product\n1.0 unit| pd_ram
+  ps_ram["ps_ram
+(process)"]
+  pd_ram -->|produced_by| ps_ram
+  ps_ram -->|produces| pd_ram
+  ps_ram -->|consumes_product\n8.0 g| pd_integrated_circuits
+  ps_ram -->|consumes_product\n4000.5 mm2| pd_printed_circuit_board
+  pd_hdd["pd_hdd
+(product)"]
+  ps_dell_3620_components -->|consumes_product\n1.0 unit| pd_hdd
+  pd_disk_drive["pd_disk_drive
+(product)"]
+  ps_dell_3620_components -->|consumes_product\n1.0 unit| pd_disk_drive
+  pd_power_supply_unit["pd_power_supply_unit
+(product)"]
+  ps_dell_3620_components -->|consumes_product\n1.0 unit| pd_power_supply_unit
+  ps_ecoinvent__market_for_power_supply_unit__for_desktop_computer___glo["ps_ecoinvent__market_for_po...
+(process)"]
+  pd_power_supply_unit -->|produced_by| ps_ecoinvent__market_for_power_supply_unit__for_desktop_computer___glo
+  pd_dell_3620_chassis["pd_dell_3620_chassis
+(product)"]
+  ps_dell_3620_computer_loubet -->|consumes_product| pd_dell_3620_chassis
+  ps_dell_3620_chassis["ps_dell_3620_chassis
+(process)"]
+  pd_dell_3620_chassis -->|produced_by| ps_dell_3620_chassis
+  ps_dell_3620_chassis -->|produces| pd_dell_3620_chassis
+  pd_steel_low_alloyed_hot_rolled["pd_steel_low-alloyed_hot_ro...
+(product)"]
+  ps_dell_3620_chassis -->|consumes_product\n5.0 kg| pd_steel_low_alloyed_hot_rolled
+  pd_sheet_rolling_steel["pd_sheet_rolling_steel
+(product)"]
+  ps_dell_3620_chassis -->|consumes_product\n5.0 kg| pd_sheet_rolling_steel
+  pd_powder_coat_steel["pd_powder_coat_steel
+(product)"]
+  ps_dell_3620_chassis -->|consumes_product\n0.53 m2| pd_powder_coat_steel
+  pd_acrylonitrile_butadiene_styrene_copolymer["pd_acrylonitrile-butadiene-...
+(product)"]
+  ps_dell_3620_chassis -->|consumes_product\n0.15 kg| pd_acrylonitrile_butadiene_styrene_copolymer
+  pd_stretch_blow_moulding["pd_stretch_blow_moulding
+(product)"]
+  ps_dell_3620_chassis -->|consumes_product\n0.15 kg| pd_stretch_blow_moulding
+  pd_cable_ribbon_cable_20_pin_with_plugs["pd_cable_ribbon_cable_20-pi...
+(product)"]
+  ps_dell_3620_chassis -->|consumes_product\n0.05 kg| pd_cable_ribbon_cable_20_pin_with_plugs
+  pd_cable_connector_for_computer_without_plugs["pd_cable_connector_for_comp...
+(product)"]
+  ps_dell_3620_chassis -->|consumes_product\n1.8 m| pd_cable_connector_for_computer_without_plugs
+  pd_plug_inlet_and_outlet_for_computer_cable["pd_plug_inlet_and_outlet_fo...
+(product)"]
+  ps_dell_3620_chassis -->|consumes_product\n1.0 unit| pd_plug_inlet_and_outlet_for_computer_cable
+  ps_ecoinvent__market_for_plug_inlet_and_outlet_for_computer_cable___apos_u___glo["ps_ecoinvent__market_for_pl...
+(process)"]
+  pd_plug_inlet_and_outlet_for_computer_cable -->|produced_by| ps_ecoinvent__market_for_plug_inlet_and_outlet_for_computer_cable___apos_u___glo
+  pd_cable_network_cable_category_5_without_plugs["pd_cable_network_cable_cate...
+(product)"]
+  ps_dell_3620_chassis -->|consumes_product\n3.0 m| pd_cable_network_cable_category_5_without_plugs
+  pd_plug_inlet_and_outlet_for_network_cable["pd_plug_inlet_and_outlet_fo...
+(product)"]
+  ps_dell_3620_chassis -->|consumes_product\n1.0 unit| pd_plug_inlet_and_outlet_for_network_cable
+  ps_ecoinvent__market_for_plug_inlet_and_outlet_for_network_cable___apos_u___glo["ps_ecoinvent__market_for_pl...
+(process)"]
+  pd_plug_inlet_and_outlet_for_network_cable -->|produced_by| ps_ecoinvent__market_for_plug_inlet_and_outlet_for_network_cable___apos_u___glo
+  pd_desktop_120mm_air_cooling_system["pd_desktop_120mm_air-coolin...
+(product)"]
+  ps_dell_3620_chassis -->|consumes_product\n1.0 unit| pd_desktop_120mm_air_cooling_system
+  pd_120mm_diameter_fan["pd_120mm_diameter_fan
+(product)"]
+  ps_dell_3620_chassis -->|consumes_product\n1.0 unit| pd_120mm_diameter_fan
+  ps_assembly_of_computer["ps_assembly_of_computer
+(process)"]
+  ps_dell_3620_computer_loubet -->|consumes_process| ps_assembly_of_computer
+  ps_electricity["ps_electricity
+(process)"]
+  ps_assembly_of_computer -->|consumes_process\n2.77 kWh| ps_electricity
+  ps_production_of_tap_water["ps_production_of_tap_water
+(process)"]
+  ps_assembly_of_computer -->|consumes_process\n1.6 m3| ps_production_of_tap_water
+  ps_treatment_of_waste_water["ps_treatment_of_waste_water
+(process)"]
+  ps_assembly_of_computer -->|consumes_process\n1.6 m3| ps_treatment_of_waste_water
+  ps_packaging_of_computer["ps_packaging_of_computer
+(process)"]
+  ps_dell_3620_computer_loubet -->|consumes_process| ps_packaging_of_computer
+  pd_corrugated_board_box["pd_corrugated_board_box
+(product)"]
+  ps_packaging_of_computer -->|consumes_product\n2.2 kg| pd_corrugated_board_box
+  pd_polypropylene["pd_polypropylene
+(product)"]
+  ps_packaging_of_computer -->|consumes_product\n0.16 kg| pd_polypropylene
+  pd_polymer_foaming["pd_polymer_foaming
+(product)"]
+  ps_packaging_of_computer -->|consumes_product\n0.16 kg| pd_polymer_foaming
+  ps_transport_for_computer_production["ps_transport_for_computer_p...
+(process)"]
+  ps_dell_3620_computer_loubet -->|consumes_process| ps_transport_for_computer_production
+  ps_use_of_computer["ps_use_of_computer
+(process)"]
+  ps_dell_3620_computer_loubet -->|consumes_process| ps_use_of_computer
+  ps_electricity_low_voltage["ps_electricity_low_voltage
+(process)"]
+  ps_use_of_computer -->|consumes_process\n505.43 kWh| ps_electricity_low_voltage
+  ps_end_of_life_of_computer["ps_end-of-life_of_computer
+(process)"]
+  ps_dell_3620_computer_loubet -->|consumes_process| ps_end_of_life_of_computer
+  class pd_dell_3620_computer product;
+  class ps_dell_3620_computer_loubet process;
+  class pd_dell_3620_components product;
+  class ps_dell_3620_components process;
+  class pd_dell_3620_motherboard product;
+  class ps_dell_3620_motherboard_loubet process;
+  class pd_processor product;
+  class ps_ecoinvent__market_for_integrated_circuit__logic_type___integrated_circuit__logic_type___glo process;
+  class pd_wafer product;
+  class ps_ecoinvent__market_for_wafer__fabricated__for_integrated_circuit___glo process;
+  class pd_electrolytic_capacitors multi_producer_product;
+  class ps_ecoinvent__market_for_capacitor_electrolyte_type__2cm_height___glo process;
+  class ps_electrolytic_capacitors_aging_and_inspection_zhang process;
+  class pd_electrolytic_capacitors_waste multi_producer_product;
+  class pd_capacitors_before_aging multi_producer_product;
+  class ps_electrolytic_capacitors_assembly_including_sleeving_zhang process;
+  class pd_capacitors_waste multi_producer_product;
+  class pd_elements_before_assembly product;
+  class pd_sealing_cover product;
+  class pd_can product;
+  class pd_rivet product;
+  class pd_terminal product;
+  class pd_sleeve product;
+  class pd_electricity multi_producer_product;
+  class ps_slitting_of_cathode_foil_zhang process;
+  class pd_al_coil_of_0_05mm_cathode_etcthed_foil product;
+  class pd_cathode_etched_foil product;
+  class pd_scraps_of_cathode_etched_foil product;
+  class ps_slitting_of_separator_paper_zhang process;
+  class pd_separator_paper_coil product;
+  class pd_separator_paper product;
+  class pd_scraps_of_separator_paper product;
+  class pd_smd product;
+  class ps_ecoinvent__market_for_capacitor_for_surface_mounting___glo process;
+  class pd_inductors product;
+  class ps_ecoinvent__market_for_inductor_low_value_multilayer_chip___glo process;
+  class pd_integrated_circuits product;
+  class ps_ecoinvent__market_for_integrated_circuit_memory_type___glo process;
+  class pd_printed_circuit_board product;
+  class ps_ecoinvent__market_for_printed_wiring_board__for_surface_mounting__pb_free_surface___glo process;
+  class ps_ecoinvent__market_for_mounting__surface_mount_technology__pb_free_solder___glo process;
+  class pd_pcie_ram_slots product;
+  class ps_ecoinvent__market_for_electric_connector__peripheral_component_interconnect_buss___glo process;
+  class pd_remaining_connectors product;
+  class ps_ecoinvent__market_for_electric_connector__peripheral_type_buss___glo process;
+  class pd_gpu multi_producer_product;
+  class ps_gpu_loubet process;
+  class pd_ics product;
+  class ps_ecoinvent__market_for_integrated_circuit_logic_type___glo process;
+  class pd_memory_ics product;
+  class pd_die product;
+  class ps_ecoinvent__market_for_wafer_fabricated_for_integrated_circuit___glo process;
+  class pd_pcb product;
+  class ps_ecoinvent__market_for_printed_wiring_board_for_surface_mounting_pb_free_surface___glo process;
+  class ps_ecoinvent__market_for_mounting_surface_mount_technology_pb_free_solder___glo process;
+  class pd_connectors product;
+  class ps_ecoinvent__market_for_electric_connector_peripheral_type_buss___glo process;
+  class ps_nvidia_ai_gpu_chip_parameter_appa process;
+  class ps_ai_use_phase process;
+  class ps_electricity_no_ei process;
+  class ps_nvidia_gpu_chip_manufacturing process;
+  class ps_nvidia_gpu_die_manufacturing process;
+  class ps_functional_logic_die_manufacturing process;
+  class ps_logic_die_manufacturing process;
+  class ps_logic_wafer_manufacturing process;
+  class ps_bga_package_manufacturing process;
+  class ps_gold_extraction process;
+  class pd_ram product;
+  class ps_ram process;
+  class pd_hdd product;
+  class pd_disk_drive product;
+  class pd_power_supply_unit product;
+  class ps_ecoinvent__market_for_power_supply_unit__for_desktop_computer___glo process;
+  class pd_dell_3620_chassis product;
+  class ps_dell_3620_chassis process;
+  class pd_steel_low_alloyed_hot_rolled product;
+  class pd_sheet_rolling_steel product;
+  class pd_powder_coat_steel product;
+  class pd_acrylonitrile_butadiene_styrene_copolymer product;
+  class pd_stretch_blow_moulding product;
+  class pd_cable_ribbon_cable_20_pin_with_plugs product;
+  class pd_cable_connector_for_computer_without_plugs product;
+  class pd_plug_inlet_and_outlet_for_computer_cable product;
+  class ps_ecoinvent__market_for_plug_inlet_and_outlet_for_computer_cable___apos_u___glo process;
+  class pd_cable_network_cable_category_5_without_plugs product;
+  class pd_plug_inlet_and_outlet_for_network_cable product;
+  class ps_ecoinvent__market_for_plug_inlet_and_outlet_for_network_cable___apos_u___glo process;
+  class pd_desktop_120mm_air_cooling_system product;
+  class pd_120mm_diameter_fan product;
+  class ps_assembly_of_computer process;
+  class ps_electricity process;
+  class ps_production_of_tap_water process;
+  class ps_treatment_of_waste_water process;
+  class ps_packaging_of_computer process;
+  class pd_corrugated_board_box product;
+  class pd_polypropylene product;
+  class pd_polymer_foaming product;
+  class ps_transport_for_computer_production process;
+  class ps_use_of_computer process;
+  class ps_electricity_low_voltage process;
+  class ps_end_of_life_of_computer process;

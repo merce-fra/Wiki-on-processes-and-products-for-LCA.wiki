@@ -1,0 +1,1266 @@
+[
+  {
+    "rel": "produced_by",
+    "source": "pd_dell_3620_computer",
+    "target": "ps_dell_3620_computer_loubet",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_dell_3620_computer_loubet",
+    "target": "pd_dell_3620_computer",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_computer_loubet",
+    "target": "pd_dell_3620_components",
+    "quantity": null,
+    "unit": null,
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_dell_3620_components",
+    "target": "ps_dell_3620_components",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_dell_3620_components",
+    "target": "pd_dell_3620_components",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_components",
+    "target": "pd_dell_3620_motherboard",
+    "quantity": 1.0,
+    "unit": "unit",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_dell_3620_motherboard",
+    "target": "ps_dell_3620_motherboard_loubet",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_dell_3620_motherboard_loubet",
+    "target": "pd_dell_3620_motherboard",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_motherboard_loubet",
+    "target": "pd_processor",
+    "quantity": 6.8,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_processor",
+    "target": "ps_ecoinvent__market_for_integrated_circuit__logic_type___integrated_circuit__logic_type___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_motherboard_loubet",
+    "target": "pd_wafer",
+    "quantity": 64.0,
+    "unit": "mm2",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_wafer",
+    "target": "ps_ecoinvent__market_for_wafer__fabricated__for_integrated_circuit___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_motherboard_loubet",
+    "target": "pd_electrolytic_capacitors",
+    "quantity": 54.2,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_electrolytic_capacitors",
+    "target": "ps_ecoinvent__market_for_capacitor_electrolyte_type__2cm_height___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_electrolytic_capacitors",
+    "target": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+    "target": "pd_electrolytic_capacitors",
+    "quantity": 1728.0,
+    "unit": "pcs",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produces",
+    "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+    "target": "pd_electrolytic_capacitors_waste",
+    "quantity": 72.0,
+    "unit": "pcs",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_electrolytic_capacitors_waste",
+    "target": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+    "target": "pd_capacitors_before_aging",
+    "quantity": 1800.0,
+    "unit": "pcs",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_capacitors_before_aging",
+    "target": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_capacitors_before_aging",
+    "quantity": 980.1,
+    "unit": "pcs",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produces",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_capacitors_waste",
+    "quantity": 19.9,
+    "unit": "pcs",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_elements_before_assembly",
+    "quantity": 1000.0,
+    "unit": "pcs",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_sealing_cover",
+    "quantity": 2.37,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_can",
+    "quantity": 9.46,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_rivet",
+    "quantity": 0.06,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_terminal",
+    "quantity": 0.15,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_sleeve",
+    "quantity": 0.961,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_electricity",
+    "quantity": 1.389,
+    "unit": "kWh",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+    "target": "pd_electricity",
+    "quantity": 71.036,
+    "unit": "kWh",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_electricity",
+    "target": "ps_slitting_of_cathode_foil_zhang",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_slitting_of_cathode_foil_zhang",
+    "target": "pd_al_coil_of_0.05mm_cathode_etcthed_foil",
+    "quantity": 373.885,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produces",
+    "source": "ps_slitting_of_cathode_foil_zhang",
+    "target": "pd_electricity",
+    "quantity": 1.812,
+    "unit": "kWh",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes",
+    "source": "ps_slitting_of_cathode_foil_zhang",
+    "target": "pd_cathode_etched_foil",
+    "quantity": 361.173,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes",
+    "source": "ps_slitting_of_cathode_foil_zhang",
+    "target": "pd_scraps_of_cathode_etched_foil",
+    "quantity": 12.712,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_electricity",
+    "target": "ps_slitting_of_separator_paper_zhang",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_slitting_of_separator_paper_zhang",
+    "target": "pd_separator_paper_coil",
+    "quantity": 115.488,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produces",
+    "source": "ps_slitting_of_separator_paper_zhang",
+    "target": "pd_electricity",
+    "quantity": 1.83,
+    "unit": "kWh",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes",
+    "source": "ps_slitting_of_separator_paper_zhang",
+    "target": "pd_separator_paper",
+    "quantity": 110.868,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes",
+    "source": "ps_slitting_of_separator_paper_zhang",
+    "target": "pd_scraps_of_separator_paper",
+    "quantity": 4.62,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_motherboard_loubet",
+    "target": "pd_smd",
+    "quantity": 91.5,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_smd",
+    "target": "ps_ecoinvent__market_for_capacitor_for_surface_mounting___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_motherboard_loubet",
+    "target": "pd_inductors",
+    "quantity": 17.0,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_inductors",
+    "target": "ps_ecoinvent__market_for_inductor_low_value_multilayer_chip___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_motherboard_loubet",
+    "target": "pd_integrated_circuits",
+    "quantity": 50.0,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_integrated_circuits",
+    "target": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_motherboard_loubet",
+    "target": "pd_printed_circuit_board",
+    "quantity": 67081.0,
+    "unit": "mm2",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_printed_circuit_board",
+    "target": "ps_ecoinvent__market_for_printed_wiring_board__for_surface_mounting__pb_free_surface___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_printed_circuit_board",
+    "target": "ps_ecoinvent__market_for_mounting__surface_mount_technology__pb_free_solder___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_motherboard_loubet",
+    "target": "pd_pcie_ram_slots",
+    "quantity": 81.2,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_pcie_ram_slots",
+    "target": "ps_ecoinvent__market_for_electric_connector__peripheral_component_interconnect_buss___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_motherboard_loubet",
+    "target": "pd_remaining_connectors",
+    "quantity": 182.0,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_remaining_connectors",
+    "target": "ps_ecoinvent__market_for_electric_connector__peripheral_type_buss___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_components",
+    "target": "pd_gpu",
+    "quantity": 1.0,
+    "unit": "unit",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_gpu",
+    "target": "ps_gpu_loubet",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_gpu_loubet",
+    "target": "pd_gpu",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_gpu_loubet",
+    "target": "pd_electrolytic_capacitors",
+    "quantity": 5.2,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_electrolytic_capacitors",
+    "target": "ps_ecoinvent__market_for_capacitor_electrolyte_type__2cm_height___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_electrolytic_capacitors",
+    "target": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+    "target": "pd_electrolytic_capacitors",
+    "quantity": 1728.0,
+    "unit": "pcs",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produces",
+    "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+    "target": "pd_electrolytic_capacitors_waste",
+    "quantity": 72.0,
+    "unit": "pcs",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_electrolytic_capacitors_waste",
+    "target": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+    "target": "pd_capacitors_before_aging",
+    "quantity": 1800.0,
+    "unit": "pcs",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_capacitors_before_aging",
+    "target": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_capacitors_before_aging",
+    "quantity": 980.1,
+    "unit": "pcs",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produces",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_capacitors_waste",
+    "quantity": 19.9,
+    "unit": "pcs",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_elements_before_assembly",
+    "quantity": 1000.0,
+    "unit": "pcs",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_sealing_cover",
+    "quantity": 2.37,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_can",
+    "quantity": 9.46,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_rivet",
+    "quantity": 0.06,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_terminal",
+    "quantity": 0.15,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_sleeve",
+    "quantity": 0.961,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_assembly_including_sleeving_zhang",
+    "target": "pd_electricity",
+    "quantity": 1.389,
+    "unit": "kWh",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_electrolytic_capacitors_aging_and_inspection_zhang",
+    "target": "pd_electricity",
+    "quantity": 71.036,
+    "unit": "kWh",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_electricity",
+    "target": "ps_slitting_of_cathode_foil_zhang",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_slitting_of_cathode_foil_zhang",
+    "target": "pd_al_coil_of_0.05mm_cathode_etcthed_foil",
+    "quantity": 373.885,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produces",
+    "source": "ps_slitting_of_cathode_foil_zhang",
+    "target": "pd_electricity",
+    "quantity": 1.812,
+    "unit": "kWh",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes",
+    "source": "ps_slitting_of_cathode_foil_zhang",
+    "target": "pd_cathode_etched_foil",
+    "quantity": 361.173,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes",
+    "source": "ps_slitting_of_cathode_foil_zhang",
+    "target": "pd_scraps_of_cathode_etched_foil",
+    "quantity": 12.712,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_electricity",
+    "target": "ps_slitting_of_separator_paper_zhang",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_slitting_of_separator_paper_zhang",
+    "target": "pd_separator_paper_coil",
+    "quantity": 115.488,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produces",
+    "source": "ps_slitting_of_separator_paper_zhang",
+    "target": "pd_electricity",
+    "quantity": 1.83,
+    "unit": "kWh",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes",
+    "source": "ps_slitting_of_separator_paper_zhang",
+    "target": "pd_separator_paper",
+    "quantity": 110.868,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes",
+    "source": "ps_slitting_of_separator_paper_zhang",
+    "target": "pd_scraps_of_separator_paper",
+    "quantity": 4.62,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_gpu_loubet",
+    "target": "pd_smd",
+    "quantity": 22.2,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_smd",
+    "target": "ps_ecoinvent__market_for_capacitor_for_surface_mounting___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_gpu_loubet",
+    "target": "pd_inductors",
+    "quantity": 3.8,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_inductors",
+    "target": "ps_ecoinvent__market_for_inductor_low_value_multilayer_chip___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_gpu_loubet",
+    "target": "pd_ics",
+    "quantity": 10.0,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_ics",
+    "target": "ps_ecoinvent__market_for_integrated_circuit_logic_type___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_gpu_loubet",
+    "target": "pd_memory_ics",
+    "quantity": 8.0,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_memory_ics",
+    "target": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_gpu_loubet",
+    "target": "pd_die",
+    "quantity": 81.0,
+    "unit": "mm2",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_die",
+    "target": "ps_ecoinvent__market_for_wafer_fabricated_for_integrated_circuit___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_gpu_loubet",
+    "target": "pd_pcb",
+    "quantity": 10336.0,
+    "unit": "mm2",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_pcb",
+    "target": "ps_ecoinvent__market_for_printed_wiring_board_for_surface_mounting_pb_free_surface___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_pcb",
+    "target": "ps_ecoinvent__market_for_mounting_surface_mount_technology_pb_free_solder___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_gpu_loubet",
+    "target": "pd_connectors",
+    "quantity": 20.0,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_connectors",
+    "target": "ps_ecoinvent__market_for_electric_connector_peripheral_type_buss___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_gpu_loubet",
+    "target": "pd_integrated_circuits",
+    "quantity": 8.0,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_integrated_circuits",
+    "target": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_gpu",
+    "target": "ps_nvidia_ai_gpu_chip_parameter_appa",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_nvidia_ai_gpu_chip_parameter_appa",
+    "target": "pd_gpu",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_nvidia_ai_gpu_chip_parameter_appa",
+    "target": "ps_ai_use_phase",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_ai_use_phase",
+    "target": "ps_electricity_no_ei",
+    "quantity": null,
+    "unit": null,
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_nvidia_ai_gpu_chip_parameter_appa",
+    "target": "ps_nvidia_gpu_chip_manufacturing",
+    "quantity": null,
+    "unit": null,
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_nvidia_gpu_chip_manufacturing",
+    "target": "ps_nvidia_gpu_die_manufacturing",
+    "quantity": null,
+    "unit": null,
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_nvidia_gpu_die_manufacturing",
+    "target": "ps_functional_logic_die_manufacturing",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_functional_logic_die_manufacturing",
+    "target": "ps_logic_die_manufacturing",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_logic_die_manufacturing",
+    "target": "ps_logic_wafer_manufacturing",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_nvidia_gpu_chip_manufacturing",
+    "target": "ps_bga_package_manufacturing",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_bga_package_manufacturing",
+    "target": "ps_gold_extraction",
+    "quantity": null,
+    "unit": null,
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_components",
+    "target": "pd_ram",
+    "quantity": 1.0,
+    "unit": "unit",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_ram",
+    "target": "ps_ram",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_ram",
+    "target": "pd_ram",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_ram",
+    "target": "pd_integrated_circuits",
+    "quantity": 8.0,
+    "unit": "g",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_integrated_circuits",
+    "target": "ps_ecoinvent__market_for_integrated_circuit_memory_type___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_ram",
+    "target": "pd_printed_circuit_board",
+    "quantity": 4000.5,
+    "unit": "mm2",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_printed_circuit_board",
+    "target": "ps_ecoinvent__market_for_printed_wiring_board__for_surface_mounting__pb_free_surface___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_printed_circuit_board",
+    "target": "ps_ecoinvent__market_for_mounting__surface_mount_technology__pb_free_solder___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_components",
+    "target": "pd_hdd",
+    "quantity": 1.0,
+    "unit": "unit",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_components",
+    "target": "pd_disk_drive",
+    "quantity": 1.0,
+    "unit": "unit",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_components",
+    "target": "pd_power_supply_unit",
+    "quantity": 1.0,
+    "unit": "unit",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_power_supply_unit",
+    "target": "ps_ecoinvent__market_for_power_supply_unit__for_desktop_computer___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_computer_loubet",
+    "target": "pd_dell_3620_chassis",
+    "quantity": null,
+    "unit": null,
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_dell_3620_chassis",
+    "target": "ps_dell_3620_chassis",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produces",
+    "source": "ps_dell_3620_chassis",
+    "target": "pd_dell_3620_chassis",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_chassis",
+    "target": "pd_steel_low-alloyed_hot_rolled",
+    "quantity": 5.0,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_chassis",
+    "target": "pd_sheet_rolling_steel",
+    "quantity": 5.0,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_chassis",
+    "target": "pd_powder_coat_steel",
+    "quantity": 0.53,
+    "unit": "m2",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_chassis",
+    "target": "pd_acrylonitrile-butadiene-styrene_copolymer",
+    "quantity": 0.15,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_chassis",
+    "target": "pd_stretch_blow_moulding",
+    "quantity": 0.15,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_chassis",
+    "target": "pd_cable_ribbon_cable_20-pin_with_plugs",
+    "quantity": 0.05,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_chassis",
+    "target": "pd_cable_connector_for_computer_without_plugs",
+    "quantity": 1.8,
+    "unit": "m",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_chassis",
+    "target": "pd_plug_inlet_and_outlet_for_computer_cable",
+    "quantity": 1.0,
+    "unit": "unit",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_plug_inlet_and_outlet_for_computer_cable",
+    "target": "ps_ecoinvent__market_for_plug_inlet_and_outlet_for_computer_cable___apos_u___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_chassis",
+    "target": "pd_cable_network_cable_category_5_without_plugs",
+    "quantity": 3.0,
+    "unit": "m",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_chassis",
+    "target": "pd_plug_inlet_and_outlet_for_network_cable",
+    "quantity": 1.0,
+    "unit": "unit",
+    "database": "Not specified"
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_plug_inlet_and_outlet_for_network_cable",
+    "target": "ps_ecoinvent__market_for_plug_inlet_and_outlet_for_network_cable___apos_u___glo",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_chassis",
+    "target": "pd_desktop_120mm_air-cooling_system",
+    "quantity": 1.0,
+    "unit": "unit",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_dell_3620_chassis",
+    "target": "pd_120mm_diameter_fan",
+    "quantity": 1.0,
+    "unit": "unit",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_dell_3620_computer_loubet",
+    "target": "ps_assembly_of_computer",
+    "quantity": null,
+    "unit": null,
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_assembly_of_computer",
+    "target": "ps_electricity",
+    "quantity": 2.77,
+    "unit": "kWh",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_assembly_of_computer",
+    "target": "ps_production_of_tap_water",
+    "quantity": 1.6,
+    "unit": "m3",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_assembly_of_computer",
+    "target": "ps_treatment_of_waste_water",
+    "quantity": 1.6,
+    "unit": "m3",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_dell_3620_computer_loubet",
+    "target": "ps_packaging_of_computer",
+    "quantity": null,
+    "unit": null,
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_packaging_of_computer",
+    "target": "pd_corrugated_board_box",
+    "quantity": 2.2,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_packaging_of_computer",
+    "target": "pd_polypropylene",
+    "quantity": 0.16,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_product",
+    "source": "ps_packaging_of_computer",
+    "target": "pd_polymer_foaming",
+    "quantity": 0.16,
+    "unit": "kg",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_dell_3620_computer_loubet",
+    "target": "ps_transport_for_computer_production",
+    "quantity": null,
+    "unit": null,
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_dell_3620_computer_loubet",
+    "target": "ps_use_of_computer",
+    "quantity": null,
+    "unit": null,
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_use_of_computer",
+    "target": "ps_electricity_low_voltage",
+    "quantity": 505.43,
+    "unit": "kWh",
+    "database": "Not specified"
+  },
+  {
+    "rel": "consumes_process",
+    "source": "ps_dell_3620_computer_loubet",
+    "target": "ps_end-of-life_of_computer",
+    "quantity": null,
+    "unit": null,
+    "database": "Not specified"
+  },
+  {
+    "rel": "references",
+    "source": "ps_dell_3620_computer_loubet",
+    "target": "pd_dell_3620_computer",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "references",
+    "source": "ps_dell_3620_computer_loubet",
+    "target": "ps_dell_3620_computer_loubet",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_dell_3620_computer",
+    "target": "ps_original_process_for_product_as_root_node_",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_dell_3620_computer",
+    "target": "ps_original_lci_scope__inventory_of_one_computer_for_one_year_",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  },
+  {
+    "rel": "produced_by",
+    "source": "pd_dell_3620_computer",
+    "target": "rn_pd_dell_3620_computer_ps_dell_3620_computer_loubet",
+    "quantity": null,
+    "unit": null,
+    "database": null
+  }
+]

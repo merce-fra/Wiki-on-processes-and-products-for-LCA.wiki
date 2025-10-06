@@ -326,6 +326,17 @@ graph TD
   ps_end_of_life_of_computer["ps_end-of-life_of_computer
 (process)"]
   ps_dell_3620_computer_loubet -->|consumes_process| ps_end_of_life_of_computer
+  ps_dell_3620_computer_loubet -->|references| pd_dell_3620_computer
+  ps_dell_3620_computer_loubet -->|references| ps_dell_3620_computer_loubet
+  ps_original_process_for_product_as_root_node_["ps_original_process_for_pro...
+(process)"]
+  pd_dell_3620_computer -->|produced_by| ps_original_process_for_product_as_root_node_
+  ps_original_lci_scope__inventory_of_one_computer_for_one_year_["ps_original_lci_scope__inve...
+(process)"]
+  pd_dell_3620_computer -->|produced_by| ps_original_lci_scope__inventory_of_one_computer_for_one_year_
+  rn_pd_dell_3620_computer_ps_dell_3620_computer_loubet["rn_pd_dell_3620_computer_ps...
+(unknown)"]
+  pd_dell_3620_computer -->|produced_by| rn_pd_dell_3620_computer_ps_dell_3620_computer_loubet
   class pd_dell_3620_computer product;
   class ps_dell_3620_computer_loubet process;
   class pd_dell_3620_components product;
@@ -427,3 +438,6 @@ graph TD
   class ps_use_of_computer process;
   class ps_electricity_low_voltage process;
   class ps_end_of_life_of_computer process;
+  class ps_original_process_for_product_as_root_node_ process;
+  class ps_original_lci_scope__inventory_of_one_computer_for_one_year_ process;
+  class rn_pd_dell_3620_computer_ps_dell_3620_computer_loubet unknown;
