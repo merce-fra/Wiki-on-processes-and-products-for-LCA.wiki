@@ -1,0 +1,48 @@
+%%{init: {'flowchart': {'htmlLabels': false}} }%%
+graph TD
+  classDef product fill:#e8f5e9,stroke:#2e7d32,color:#1b5e20,stroke-width:1px;
+  classDef process fill:#e3f2fd,stroke:#1565c0,color:#0d47a1,stroke-width:1px;
+  classDef unknown fill:#fff3e0,stroke:#ef6c00,color:#e65100,stroke-width:1px;
+  classDef multi_producer_product fill:#ffebee,stroke:#c62828,color:#b71c1c,stroke-width:2px;
+  pd_livebox_6["pd_livebox_6
+(product)"]
+  ps_livebox_6_production["ps_livebox_6_production
+(process)"]
+  pd_livebox_6 -->|produced_by| ps_livebox_6_production
+  ps_livebox_6_production -->|produces| pd_livebox_6
+  pd_Livebox_6_Connectivity_components["pd_Livebox_6_Connectivity_c...
+(product)"]
+  ps_livebox_6_production -->|consumes_product\n1.0 unit| pd_Livebox_6_Connectivity_components
+  pd_Livebox_6_User_interface["pd_Livebox_6_User_interface
+(product)"]
+  ps_livebox_6_production -->|consumes_product\n1.0 unit| pd_Livebox_6_User_interface
+  pd_Livebox_6_Thermal_dissipation_components["pd_Livebox_6_Thermal_dissip...
+(product)"]
+  ps_livebox_6_production -->|consumes_product\n1.0 unit| pd_Livebox_6_Thermal_dissipation_components
+  pd_Livebox_6_Electronics_and_circuits_components["pd_Livebox_6_Electronics_an...
+(product)"]
+  ps_livebox_6_production -->|consumes_product\n1.0 unit| pd_Livebox_6_Electronics_and_circuits_components
+  pd_Livebox_6_Power_and_energy_management["pd_Livebox_6_Power_and_ener...
+(product)"]
+  ps_livebox_6_production -->|consumes_product\n1.0 unit| pd_Livebox_6_Power_and_energy_management
+  pd_Livebox_6_optical_components["pd_Livebox_6_optical_compon...
+(product)"]
+  ps_livebox_6_production -->|consumes_product\n1.0 unit| pd_Livebox_6_optical_components
+  ps_livebox_6_production -->|references| pd_livebox_6
+  ps_livebox_6_production -->|references| ps_livebox_6_production
+  ps_original_process_for_product_as_root_node_["ps_original_process_for_pro...
+(process)"]
+  pd_livebox_6 -->|produced_by| ps_original_process_for_product_as_root_node_
+  ps_original_lci_scope__inventory_of_one_livebox_6_["ps_original_lci_scope__inve...
+(process)"]
+  pd_livebox_6 -->|produced_by| ps_original_lci_scope__inventory_of_one_livebox_6_
+  class pd_livebox_6 product;
+  class ps_livebox_6_production process;
+  class pd_Livebox_6_Connectivity_components product;
+  class pd_Livebox_6_User_interface product;
+  class pd_Livebox_6_Thermal_dissipation_components product;
+  class pd_Livebox_6_Electronics_and_circuits_components product;
+  class pd_Livebox_6_Power_and_energy_management product;
+  class pd_Livebox_6_optical_components product;
+  class ps_original_process_for_product_as_root_node_ process;
+  class ps_original_lci_scope__inventory_of_one_livebox_6_ process;
