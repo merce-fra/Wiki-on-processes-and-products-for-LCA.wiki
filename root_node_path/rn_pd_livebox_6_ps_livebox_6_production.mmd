@@ -28,6 +28,17 @@ graph TD
   pd_Livebox_6_optical_components["pd_Livebox_6_optical_compon...
 (product)"]
   ps_livebox_6_production -->|consumes_product\n1.0 unit| pd_Livebox_6_optical_components
+  ps_livebox_6_production -->|references| pd_livebox_6
+  ps_livebox_6_production -->|references| ps_livebox_6_production
+  ps_original_process_for_product_as_root_node_["ps_original_process_for_pro...
+(process)"]
+  pd_livebox_6 -->|produced_by| ps_original_process_for_product_as_root_node_
+  ps_original_lci_scope__inventory_of_one_livebox_6_["ps_original_lci_scope__inve...
+(process)"]
+  pd_livebox_6 -->|produced_by| ps_original_lci_scope__inventory_of_one_livebox_6_
+  rn_pd_livebox_6_ps_livebox_6_production["rn_pd_livebox_6_ps_livebox_...
+(unknown)"]
+  pd_livebox_6 -->|produced_by| rn_pd_livebox_6_ps_livebox_6_production
   class pd_livebox_6 product;
   class ps_livebox_6_production process;
   class pd_Livebox_6_Connectivity_components product;
@@ -36,3 +47,6 @@ graph TD
   class pd_Livebox_6_Electronics_and_circuits_components product;
   class pd_Livebox_6_Power_and_energy_management product;
   class pd_Livebox_6_optical_components product;
+  class ps_original_process_for_product_as_root_node_ process;
+  class ps_original_lci_scope__inventory_of_one_livebox_6_ process;
+  class rn_pd_livebox_6_ps_livebox_6_production unknown;
