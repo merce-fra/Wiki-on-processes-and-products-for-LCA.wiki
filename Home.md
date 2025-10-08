@@ -13,6 +13,6 @@ The list of all products and processes can be found at the following pages :
 
 Example of dependency tree:
 * See below for the product [pd_dell_3620_computer](pd_dell_3620_computer) generated with the script `build_lca_tree.py` (click [here](out_tree/graph_pd_dell_3620_computer.svg) to see the source image).
-* Click [here](root_node_path\rn_pd_smd_thin_resistor_ps_smd_thin_resistor.svg) for the tree of the product [pd_smd_thin_resistor](pd_smd_thin_resistor) generated automatically when importing the data with `import_data_wiki.py`.
+* Click [here](root_node_path/rn_pd_smd_thin_resistor_ps_smd_thin_resistor.svg) for the tree of the product [pd_smd_thin_resistor](pd_smd_thin_resistor) generated automatically when importing the data with `import_data_wiki.py`.
 
 ![Dependency tree for the product pd_dell_3620_computer](out_tree/graph_pd_dell_3620_computer.svg)
