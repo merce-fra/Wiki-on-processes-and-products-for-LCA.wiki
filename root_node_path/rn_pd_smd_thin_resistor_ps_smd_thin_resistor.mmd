@@ -1,0 +1,447 @@
+%%{init: {'flowchart': {'htmlLabels': false}} }%%
+graph TD
+  classDef product fill:#e8f5e9,stroke:#2e7d32,color:#1b5e20,stroke-width:1px;
+  classDef process fill:#e3f2fd,stroke:#1565c0,color:#0d47a1,stroke-width:1px;
+  classDef unknown fill:#fff3e0,stroke:#ef6c00,color:#e65100,stroke-width:1px;
+  classDef multi_producer_product fill:#ffebee,stroke:#c62828,color:#b71c1c,stroke-width:2px;
+  pd_smd_thin_resistor["pd_smd_thin_resistor
+(product)"]
+  ps_smd_thin_resistor_production["ps_smd_thin_resistor_produc...
+(process)"]
+  pd_smd_thin_resistor -->|produced_by| ps_smd_thin_resistor_production
+  ps_smd_thin_resistor_production -->|produces| pd_smd_thin_resistor
+  pd_substrate["pd_substrate
+(product)"]
+  ps_smd_thin_resistor_production -->|consumes_product\n0.68 kilogram| pd_substrate
+  ps_substrate_production["ps_substrate_production
+(process)"]
+  pd_substrate -->|produced_by| ps_substrate_production
+  ps_substrate_production -->|produces| pd_substrate
+  pd_barium_titanate["pd_barium_titanate
+(product)"]
+  ps_substrate_production -->|consumes_product\n0.3 kilogram| pd_barium_titanate
+  ps_barium_titanate_production["ps_barium_titanate_production
+(process)"]
+  pd_barium_titanate -->|produced_by| ps_barium_titanate_production
+  ps_barium_titanate_production -->|produces| pd_barium_titanate
+  pd_titanium_dioxide["pd_titanium_dioxide
+(product)"]
+  ps_barium_titanate_production -->|consumes_product\n0.343 kilogram| pd_titanium_dioxide
+  pd_barium_carbonate["pd_barium_carbonate
+(product)"]
+  ps_barium_titanate_production -->|consumes_product\n0.846 kilogram| pd_barium_carbonate
+  pd_potassium_fluoride["pd_potassium_fluoride
+(product)"]
+  ps_barium_titanate_production -->|consumes_product\n0.1 kilogram| pd_potassium_fluoride
+  ps_potassium_fluoride_production["ps_potassium_fluoride_produ...
+(process)"]
+  pd_potassium_fluoride -->|produced_by| ps_potassium_fluoride_production
+  ps_potassium_fluoride_production -->|produces| pd_potassium_fluoride
+  pd_potassium_carbonate["pd_potassium_carbonate
+(product)"]
+  ps_potassium_fluoride_production -->|consumes_product\n0.633302 kilogram| pd_potassium_carbonate
+  pd_water__ultrapure["pd_water,_ultrapure
+(product)"]
+  ps_potassium_fluoride_production -->|consumes_product\n0.660401 kilogram| pd_water__ultrapure
+  pd_electricity__low_voltage["pd_electricity,_low_voltage
+(product)"]
+  ps_potassium_fluoride_production -->|consumes_product\n0.1 kilowatt hour| pd_electricity__low_voltage
+  bp_market_for_hydrogen_fluoride["bp_market_for_hydrogen_fluo...
+(unknown)"]
+  ps_potassium_fluoride_production -->|references\n0.366694 kilogram| bp_market_for_hydrogen_fluoride
+  ps_potassium_fluoride_production -->|references| pd_smd_thin_resistor
+  ps_smd_thin_resistor["ps_smd_thin_resistor
+(process)"]
+  ps_potassium_fluoride_production -->|references| ps_smd_thin_resistor
+  ps_barium_titanate_production -->|consumes_product\n1.0 kilogram| pd_water__ultrapure
+  ps_barium_titanate_production -->|consumes_product\n0.1 kilowatt hour| pd_electricity__low_voltage
+  ps_barium_titanate_production -->|references| pd_smd_thin_resistor
+  ps_barium_titanate_production -->|references| ps_smd_thin_resistor
+  pd_boron_nitride["pd_boron_nitride
+(product)"]
+  ps_substrate_production -->|consumes_product\n0.2 kilogram| pd_boron_nitride
+  ps_boron_nitride_production["ps_boron_nitride_production
+(process)"]
+  pd_boron_nitride -->|produced_by| ps_boron_nitride_production
+  ps_boron_nitride_production -->|produces| pd_boron_nitride
+  pd_boric_acid__anhydrous__powder["pd_boric_acid,_anhydrous,_p...
+(product)"]
+  ps_boron_nitride_production -->|consumes_product\n2.49 kilogram| pd_boric_acid__anhydrous__powder
+  pd_ammonia__anhydrous__liquid["pd_ammonia,_anhydrous,_liquid
+(product)"]
+  ps_boron_nitride_production -->|consumes_product\n0.69 kilogram| pd_ammonia__anhydrous__liquid
+  ps_boron_nitride_production -->|consumes_product\n0.25 kilowatt hour| pd_electricity__low_voltage
+  bp_market_for_nitrogen__liquid["bp_market_for_nitrogen,_liquid
+(unknown)"]
+  ps_boron_nitride_production -->|references\n0.2 kilogram| bp_market_for_nitrogen__liquid
+  ps_boron_nitride_production -->|references| pd_smd_thin_resistor
+  ps_boron_nitride_production -->|references| ps_smd_thin_resistor
+  pd_aluminium_nitride["pd_aluminium_nitride
+(product)"]
+  ps_substrate_production -->|consumes_product\n0.1 kilogram| pd_aluminium_nitride
+  ps_aluminium_nitride_production["ps_aluminium_nitride_produc...
+(process)"]
+  pd_aluminium_nitride -->|produced_by| ps_aluminium_nitride_production
+  ps_aluminium_nitride_production -->|produces| pd_aluminium_nitride
+  pd_aluminium_oxide__metallurgical["pd_aluminium_oxide,_metallu...
+(product)"]
+  ps_aluminium_nitride_production -->|consumes_product\n1.243 kilogram| pd_aluminium_oxide__metallurgical
+  pd_yttrium_oxide["pd_yttrium_oxide
+(product)"]
+  ps_aluminium_nitride_production -->|consumes_product\n0.02 kilogram| pd_yttrium_oxide
+  pd_carbon_black["pd_carbon_black
+(product)"]
+  ps_aluminium_nitride_production -->|consumes_product\n0.01 kilogram| pd_carbon_black
+  pd_natural_gas__liquefied["pd_natural_gas,_liquefied
+(product)"]
+  ps_aluminium_nitride_production -->|consumes_product\n0.1 cubic meter| pd_natural_gas__liquefied
+  ps_aluminium_nitride_production -->|consumes_product\n0.25 kilowatt hour| pd_electricity__low_voltage
+  ps_aluminium_nitride_production -->|references\n0.341 kilogram| bp_market_for_nitrogen__liquid
+  ps_aluminium_nitride_production -->|references| pd_smd_thin_resistor
+  ps_aluminium_nitride_production -->|references| ps_smd_thin_resistor
+  pd_aluminium_oxide__non_metallurgical["pd_aluminium_oxide,_non-met...
+(product)"]
+  ps_substrate_production -->|consumes_product\n0.4 kilogram| pd_aluminium_oxide__non_metallurgical
+  ps_substrate_production -->|references| pd_smd_thin_resistor
+  ps_substrate_production -->|references| ps_smd_thin_resistor
+  pd_connector["pd_connector
+(product)"]
+  ps_smd_thin_resistor_production -->|consumes_product\n0.16 kilogram| pd_connector
+  ps_connector_production["ps_connector_production
+(process)"]
+  pd_connector -->|produced_by| ps_connector_production
+  ps_connector_production -->|produces| pd_connector
+  pd_nickel__class_1["pd_nickel,_class_1
+(product)"]
+  ps_connector_production -->|consumes_product\n0.51 kilogram| pd_nickel__class_1
+  pd_dihydroterpineol["pd_dihydroterpineol
+(product)"]
+  ps_connector_production -->|consumes_product\n0.12 kilogram| pd_dihydroterpineol
+  ps_dihydroterpineol_production["ps_dihydroterpineol_production
+(process)"]
+  pd_dihydroterpineol -->|produced_by| ps_dihydroterpineol_production
+  ps_dihydroterpineol_production -->|produces| pd_dihydroterpineol
+  pd_glucose["pd_glucose
+(product)"]
+  ps_dihydroterpineol_production -->|consumes_product\n55.0 kilogram| pd_glucose
+  pd_xylose["pd_xylose
+(product)"]
+  ps_dihydroterpineol_production -->|consumes_product\n200.0 kilogram| pd_xylose
+  ps_xylose_production["ps_xylose_production
+(process)"]
+  pd_xylose -->|produced_by| ps_xylose_production
+  ps_xylose_production -->|produces| pd_xylose
+  pd_lime["pd_lime
+(product)"]
+  ps_xylose_production -->|consumes_product\n0.451 kilogram| pd_lime
+  pd_sulfuric_acid["pd_sulfuric_acid
+(product)"]
+  ps_xylose_production -->|consumes_product\n0.597 kilogram| pd_sulfuric_acid
+  pd_tap_water["pd_tap_water
+(product)"]
+  ps_xylose_production -->|consumes_product\n41.63 kilogram| pd_tap_water
+  ps_ecoinvent__market_for_tap_water___row["ps_ecoinvent__market_for_ta...
+(process)"]
+  pd_tap_water -->|produced_by| ps_ecoinvent__market_for_tap_water___row
+  ps_xylose_production -->|consumes_product\n10.0 kilowatt hour| pd_electricity__low_voltage
+  bp_market_for_wood_chips__wet__measured_as_dry_mass["bp_market_for_wood_chips,_w...
+(unknown)"]
+  ps_xylose_production -->|references\n6.64 kilogram| bp_market_for_wood_chips__wet__measured_as_dry_mass
+  ps_xylose_production -->|references| pd_smd_thin_resistor
+  ps_xylose_production -->|references| ps_smd_thin_resistor
+  ps_dihydroterpineol_production -->|consumes_product\n10200.0 kilogram| pd_water__ultrapure
+  ps_dihydroterpineol_production -->|consumes_product\n10.0 kilowatt hour| pd_electricity__low_voltage
+  ps_dihydroterpineol_production -->|references| pd_smd_thin_resistor
+  ps_dihydroterpineol_production -->|references| ps_smd_thin_resistor
+  pd_Oleoylsarcosine["pd_Oleoylsarcosine
+(product)"]
+  ps_connector_production -->|consumes_product\n0.03 kilogram| pd_Oleoylsarcosine
+  pd_Acrylic_resin["pd_Acrylic_resin
+(product)"]
+  ps_connector_production -->|consumes_product\n0.33 kilogram| pd_Acrylic_resin
+  pd_oxalic_acid["pd_oxalic_acid
+(product)"]
+  ps_connector_production -->|consumes_product\n0.005 kilogram| pd_oxalic_acid
+  pd_acetone__liquid["pd_acetone,_liquid
+(product)"]
+  ps_connector_production -->|consumes_product\n1.0 kilogram| pd_acetone__liquid
+  ps_connector_production -->|consumes_product\n0.8 kilogram| pd_water__ultrapure
+  ps_connector_production -->|consumes_product\n0.5 kilowatt hour| pd_electricity__low_voltage
+  ps_connector_production -->|references| pd_smd_thin_resistor
+  ps_connector_production -->|references| ps_smd_thin_resistor
+  pd_resistance["pd_resistance
+(product)"]
+  ps_smd_thin_resistor_production -->|consumes_product\n0.02 kilogram| pd_resistance
+  ps_resistance_production["ps_resistance_production
+(process)"]
+  pd_resistance -->|produced_by| ps_resistance_production
+  ps_resistance_production -->|produces| pd_resistance
+  pd_cermet__carbide_nickel["pd_cermet_(carbide-nickel
+(product)"]
+  ps_resistance_production -->|consumes_product\n0.3 kilogram| pd_cermet__carbide_nickel
+  pd_tantalum_nitride["pd_tantalum_nitride
+(product)"]
+  ps_resistance_production -->|consumes_product\n0.1 kilogram| pd_tantalum_nitride
+  ps_tantalum_nitride_production["ps_tantalum_nitride_production
+(process)"]
+  pd_tantalum_nitride -->|produced_by| ps_tantalum_nitride_production
+  ps_tantalum_nitride_production -->|produces| pd_tantalum_nitride
+  pd_tantalum_powder__capacitor_grade["pd_tantalum_powder,_capacit...
+(product)"]
+  ps_tantalum_nitride_production -->|consumes_product\n0.928 kilogram| pd_tantalum_powder__capacitor_grade
+  pd_nitrogen__liquid["pd_nitrogen,_liquid
+(product)"]
+  ps_tantalum_nitride_production -->|consumes_product\n0.072 kilogram| pd_nitrogen__liquid
+  ps_tantalum_nitride_production -->|consumes_product\n30.0 kilowatt hour| pd_electricity__low_voltage
+  ps_tantalum_nitride_production -->|references| pd_smd_thin_resistor
+  ps_tantalum_nitride_production -->|references| ps_smd_thin_resistor
+  pd_tin_dioxide["pd_tin_dioxide
+(product)"]
+  ps_resistance_production -->|consumes_product\n0.2 kilogram| pd_tin_dioxide
+  pd_palladium["pd_palladium
+(product)"]
+  ps_resistance_production -->|consumes_product\n0.05 kilogram| pd_palladium
+  pd_platinum["pd_platinum
+(product)"]
+  ps_resistance_production -->|consumes_product\n0.05 kilogram| pd_platinum
+  pd_NiChrome["pd_NiChrome
+(product)"]
+  ps_resistance_production -->|consumes_product\n0.3 kilogram| pd_NiChrome
+  ps_resistance_production -->|references| pd_smd_thin_resistor
+  ps_resistance_production -->|references| ps_smd_thin_resistor
+  pd_insulant_glass["pd_insulant_glass
+(product)"]
+  ps_smd_thin_resistor_production -->|consumes_product\n0.0 kilogram| pd_insulant_glass
+  ps_insulant_glass_production["ps_insulant_glass_production
+(process)"]
+  pd_insulant_glass -->|produced_by| ps_insulant_glass_production
+  ps_insulant_glass_production -->|produces| pd_insulant_glass
+  pd_glass_cullet__sorted["pd_glass_cullet,_sorted
+(product)"]
+  ps_insulant_glass_production -->|consumes_product\n0.88 kilogram| pd_glass_cullet__sorted
+  pd_ethylene_carbonate["pd_ethylene_carbonate
+(product)"]
+  ps_insulant_glass_production -->|consumes_product\n0.05 kilogram| pd_ethylene_carbonate
+  pd_polypropylene_carbonate["pd_polypropylene_carbonate
+(product)"]
+  ps_insulant_glass_production -->|consumes_product\n0.05 kilogram| pd_polypropylene_carbonate
+  ps_polypropylene_carbonate_production["ps_polypropylene_carbonate_...
+(process)"]
+  pd_polypropylene_carbonate -->|produced_by| ps_polypropylene_carbonate_production
+  ps_polypropylene_carbonate_production -->|produces| pd_polypropylene_carbonate
+  pd_propylene_oxide__liquid["pd_propylene_oxide,_liquid
+(product)"]
+  ps_polypropylene_carbonate_production -->|consumes_product\n0.845 kilogram| pd_propylene_oxide__liquid
+  pd_carbon_dioxide__liquid["pd_carbon_dioxide,_liquid
+(product)"]
+  ps_polypropylene_carbonate_production -->|consumes_product\n0.489 kilogram| pd_carbon_dioxide__liquid
+  pd_Zinc_glutarate["pd_Zinc_glutarate
+(product)"]
+  ps_polypropylene_carbonate_production -->|consumes_product\n0.1 kilogram| pd_Zinc_glutarate
+  ps_polypropylene_carbonate_production -->|references| pd_smd_thin_resistor
+  ps_polypropylene_carbonate_production -->|references| ps_smd_thin_resistor
+  ps_insulant_glass_production -->|consumes_product\n0.02 kilogram| pd_aluminium_oxide__non_metallurgical
+  ps_insulant_glass_production -->|references| pd_smd_thin_resistor
+  ps_insulant_glass_production -->|references| ps_smd_thin_resistor
+  pd_coating["pd_coating
+(product)"]
+  ps_smd_thin_resistor_production -->|consumes_product\n0.1 kilogram| pd_coating
+  ps_coating_production["ps_coating_production
+(process)"]
+  pd_coating -->|produced_by| ps_coating_production
+  ps_coating_production -->|produces| pd_coating
+  pd_acrylic_resin["pd_acrylic_resin
+(product)"]
+  ps_coating_production -->|consumes_product\n0.2 kilogram| pd_acrylic_resin
+  ps_acrylic_resin_production["ps_acrylic_resin_production
+(process)"]
+  pd_acrylic_resin -->|produced_by| ps_acrylic_resin_production
+  ps_acrylic_resin_production -->|produces| pd_acrylic_resin
+  pd_acrylic_acid["pd_acrylic_acid
+(product)"]
+  ps_acrylic_resin_production -->|consumes_product\n0.184553 kilogram| pd_acrylic_acid
+  pd_methacrylic_acid["pd_methacrylic_acid
+(product)"]
+  ps_acrylic_resin_production -->|consumes_product\n0.220476 kilogram| pd_methacrylic_acid
+  pd_styrene["pd_styrene
+(product)"]
+  ps_acrylic_resin_production -->|consumes_product\n0.266725 kilogram| pd_styrene
+  pd_butyl_acrylate["pd_butyl_acrylate
+(product)"]
+  ps_acrylic_resin_production -->|consumes_product\n0.328245 kilogram| pd_butyl_acrylate
+  pd_butyl_Acetate["pd_butyl_Acetate
+(product)"]
+  ps_acrylic_resin_production -->|consumes_product\n0.05 kilogram| pd_butyl_Acetate
+  pd_xylene["pd_xylene
+(product)"]
+  ps_acrylic_resin_production -->|consumes_product\n0.05 kilogram| pd_xylene
+  ps_acrylic_resin_production -->|consumes_product\n0.5 kilogram| pd_water__ultrapure
+  ps_acrylic_resin_production -->|consumes_product\n0.25 kilowatt hour| pd_electricity__low_voltage
+  ps_acrylic_resin_production -->|references| pd_smd_thin_resistor
+  ps_acrylic_resin_production -->|references| ps_smd_thin_resistor
+  pd_epoxy_resin__liquid["pd_epoxy_resin,_liquid
+(product)"]
+  ps_coating_production -->|consumes_product\n0.2 kilogram| pd_epoxy_resin__liquid
+  pd_silicone_resin["pd_silicone_resin
+(product)"]
+  ps_coating_production -->|consumes_product\n0.1 kilogram| pd_silicone_resin
+  ps_silicone_resin_production["ps_silicone_resin_production
+(process)"]
+  pd_silicone_resin -->|produced_by| ps_silicone_resin_production
+  ps_silicone_resin_production -->|produces| pd_silicone_resin
+  pd_hexamethyldisilazane["pd_hexamethyldisilazane
+(product)"]
+  ps_silicone_resin_production -->|consumes_product\n1.108125 kilogram| pd_hexamethyldisilazane
+  pd_sodium_metasilicate_pentahydrate__58__active_substance__powder["pd_sodium_metasilicate_pent...
+(product)"]
+  ps_silicone_resin_production -->|consumes_product\n1.410694 kilogram| pd_sodium_metasilicate_pentahydrate__58__active_substance__powder
+  pd_hydrochloric_acid__without_water__in_30__solution_state["pd_hydrochloric_acid,_witho...
+(product)"]
+  ps_silicone_resin_production -->|consumes_product\n0.81468 kilogram| pd_hydrochloric_acid__without_water__in_30__solution_state
+  pd_isopropanol["pd_isopropanol
+(product)"]
+  ps_silicone_resin_production -->|consumes_product\n0.5 kilogram| pd_isopropanol
+  ps_silicone_resin_production -->|consumes_product\n10.0 kilogram| pd_water__ultrapure
+  pd_toluene__liquid["pd_toluene,_liquid
+(product)"]
+  ps_silicone_resin_production -->|consumes_product\n0.25 kilogram| pd_toluene__liquid
+  ps_silicone_resin_production -->|consumes_product\n10.0 kilowatt hour| pd_electricity__low_voltage
+  ps_silicone_resin_production -->|references| pd_smd_thin_resistor
+  ps_silicone_resin_production -->|references| ps_smd_thin_resistor
+  pd_polyurethane__rigid_foam["pd_polyurethane,_rigid_foam
+(product)"]
+  ps_coating_production -->|consumes_product\n0.3 kilogram| pd_polyurethane__rigid_foam
+  pd_paraxylylene["pd_paraxylylene
+(product)"]
+  ps_coating_production -->|consumes_product\n0.1 kilogram| pd_paraxylylene
+  ps_paraxylylene_production["ps_paraxylylene_production
+(process)"]
+  pd_paraxylylene -->|produced_by| ps_paraxylylene_production
+  ps_paraxylylene_production -->|produces| pd_paraxylylene
+  ps_paraxylylene_production -->|consumes_product\n2.911 kilogram| pd_xylene
+  ps_paraxylylene_production -->|consumes_product\n30.0 kilowatt hour| pd_electricity__low_voltage
+  ps_paraxylylene_production -->|references| pd_smd_thin_resistor
+  ps_paraxylylene_production -->|references| ps_smd_thin_resistor
+  pd_styrene_acrylonitrile_copolymer["pd_styrene-acrylonitrile_co...
+(product)"]
+  ps_coating_production -->|consumes_product\n0.1 kilogram| pd_styrene_acrylonitrile_copolymer
+  ps_coating_production -->|references| pd_smd_thin_resistor
+  ps_coating_production -->|references| ps_smd_thin_resistor
+  pd_marking["pd_marking
+(product)"]
+  ps_smd_thin_resistor_production -->|consumes_product\n0.04 kilogram| pd_marking
+  ps_marking_production["ps_marking_production
+(process)"]
+  pd_marking -->|produced_by| ps_marking_production
+  ps_marking_production -->|produces| pd_marking
+  pd_printing_ink__rotogravure__without_solvent__in_55__toluene_solution_state["pd_printing_ink,_rotogravur...
+(product)"]
+  ps_marking_production -->|consumes_product\n1.0 kilogram| pd_printing_ink__rotogravure__without_solvent__in_55__toluene_solution_state
+  ps_marking_production -->|consumes_product\n64.0 kilowatt hour| pd_electricity__low_voltage
+  ps_marking_production -->|references| pd_smd_thin_resistor
+  ps_marking_production -->|references| ps_smd_thin_resistor
+  ps_smd_thin_resistor_production -->|consumes_product\n0.1 kilogram| pd_water__ultrapure
+  ps_smd_thin_resistor_production -->|consumes_product\n1.0 kilowatt hour| pd_electricity__low_voltage
+  ps_smd_thin_resistor_production -->|references| pd_smd_thin_resistor
+  ps_smd_thin_resistor_production -->|references| ps_smd_thin_resistor
+  ps_original_process_for_product_as_root_node_["ps_original_process_for_pro...
+(process)"]
+  pd_smd_thin_resistor -->|produced_by| ps_original_process_for_product_as_root_node_
+  ps_original_lci_scope__inventory_of_a_smd_resistor_["ps_original_lci_scope__inve...
+(process)"]
+  pd_smd_thin_resistor -->|produced_by| ps_original_lci_scope__inventory_of_a_smd_resistor_
+  TREE_PATH_PLACEHOLDER["TREE_PATH_PLACEHOLDER
+(unknown)"]
+  pd_smd_thin_resistor -->|produced_by| TREE_PATH_PLACEHOLDER
+  class pd_smd_thin_resistor product;
+  class ps_smd_thin_resistor_production process;
+  class pd_substrate product;
+  class ps_substrate_production process;
+  class pd_barium_titanate product;
+  class ps_barium_titanate_production process;
+  class pd_titanium_dioxide product;
+  class pd_barium_carbonate product;
+  class pd_potassium_fluoride product;
+  class ps_potassium_fluoride_production process;
+  class pd_potassium_carbonate product;
+  class pd_water__ultrapure product;
+  class pd_electricity__low_voltage product;
+  class bp_market_for_hydrogen_fluoride unknown;
+  class ps_smd_thin_resistor process;
+  class pd_boron_nitride product;
+  class ps_boron_nitride_production process;
+  class pd_boric_acid__anhydrous__powder product;
+  class pd_ammonia__anhydrous__liquid product;
+  class bp_market_for_nitrogen__liquid unknown;
+  class pd_aluminium_nitride product;
+  class ps_aluminium_nitride_production process;
+  class pd_aluminium_oxide__metallurgical product;
+  class pd_yttrium_oxide product;
+  class pd_carbon_black product;
+  class pd_natural_gas__liquefied product;
+  class pd_aluminium_oxide__non_metallurgical product;
+  class pd_connector product;
+  class ps_connector_production process;
+  class pd_nickel__class_1 product;
+  class pd_dihydroterpineol product;
+  class ps_dihydroterpineol_production process;
+  class pd_glucose product;
+  class pd_xylose product;
+  class ps_xylose_production process;
+  class pd_lime product;
+  class pd_sulfuric_acid product;
+  class pd_tap_water product;
+  class ps_ecoinvent__market_for_tap_water___row process;
+  class bp_market_for_wood_chips__wet__measured_as_dry_mass unknown;
+  class pd_Oleoylsarcosine product;
+  class pd_Acrylic_resin product;
+  class pd_oxalic_acid product;
+  class pd_acetone__liquid product;
+  class pd_resistance product;
+  class ps_resistance_production process;
+  class pd_cermet__carbide_nickel product;
+  class pd_tantalum_nitride product;
+  class ps_tantalum_nitride_production process;
+  class pd_tantalum_powder__capacitor_grade product;
+  class pd_nitrogen__liquid product;
+  class pd_tin_dioxide product;
+  class pd_palladium product;
+  class pd_platinum product;
+  class pd_NiChrome product;
+  class pd_insulant_glass product;
+  class ps_insulant_glass_production process;
+  class pd_glass_cullet__sorted product;
+  class pd_ethylene_carbonate product;
+  class pd_polypropylene_carbonate product;
+  class ps_polypropylene_carbonate_production process;
+  class pd_propylene_oxide__liquid product;
+  class pd_carbon_dioxide__liquid product;
+  class pd_Zinc_glutarate product;
+  class pd_coating product;
+  class ps_coating_production process;
+  class pd_acrylic_resin product;
+  class ps_acrylic_resin_production process;
+  class pd_acrylic_acid product;
+  class pd_methacrylic_acid product;
+  class pd_styrene product;
+  class pd_butyl_acrylate product;
+  class pd_butyl_Acetate product;
+  class pd_xylene product;
+  class pd_epoxy_resin__liquid product;
+  class pd_silicone_resin product;
+  class ps_silicone_resin_production process;
+  class pd_hexamethyldisilazane product;
+  class pd_sodium_metasilicate_pentahydrate__58__active_substance__powder product;
+  class pd_hydrochloric_acid__without_water__in_30__solution_state product;
+  class pd_isopropanol product;
+  class pd_toluene__liquid product;
+  class pd_polyurethane__rigid_foam product;
+  class pd_paraxylylene product;
+  class ps_paraxylylene_production process;
+  class pd_styrene_acrylonitrile_copolymer product;
+  class pd_marking product;
+  class ps_marking_production process;
+  class pd_printing_ink__rotogravure__without_solvent__in_55__toluene_solution_state product;
+  class ps_original_process_for_product_as_root_node_ process;
+  class ps_original_lci_scope__inventory_of_a_smd_resistor_ process;
+  class TREE_PATH_PLACEHOLDER unknown;
